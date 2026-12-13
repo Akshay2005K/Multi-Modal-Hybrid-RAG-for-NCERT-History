@@ -1,0 +1,230 @@
+{
+  "retrieval": {
+    "reranked": [
+      1.0,
+      0.75
+    ],
+    "dense": [
+      0.75,
+      0.75
+    ],
+    "hybrid": [
+      0.5,
+      0.625
+    ]
+  },
+  "retrieval_wins": {
+    "dense": 0,
+    "reranked": 1,
+    "ties": 1,
+    "paired": 2,
+    "rates": {
+      "dense": 0.0,
+      "reranked": 0.5,
+      "ties": 0.5
+    }
+  },
+  "answer_quality": {
+    "dense": {
+      "attempted_or_skipped": 3,
+      "scored": 3,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.25,
+      "abstention_accuracy": 1,
+      "answerable_scored": 2,
+      "unanswerable_scored": 1
+    },
+    "reranked": {
+      "attempted_or_skipped": 3,
+      "scored": 3,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5,
+      "abstention_accuracy": 1,
+      "answerable_scored": 2,
+      "unanswerable_scored": 1
+    }
+  },
+  "answer_wins": {
+    "dense": 1,
+    "reranked": 1,
+    "ties": 1,
+    "paired": 3,
+    "rates": {
+      "dense": 0.3333333333333333,
+      "reranked": 0.3333333333333333,
+      "ties": 0.3333333333333333
+    }
+  },
+  "answer_model": "gemini-3.5-flash-lite",
+  "judge_model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "question_id": "ncert-21",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 12, Ch. 1, p. 12]",
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 12, Ch. 1, p. 13]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": "Harappan and Mesopotamian urban centers both engaged in extensive trade networks to procure raw materials and goods from distant regions, utilizing water routes and maintaining long-distance contacts. [Class 12, Ch. 1, p. 14] [Class 11, Ch. 1, p. 13] [Class 11, Ch. 1, p. 24]\n\nHarappan cities procured raw materials like shell, lapis lazuli, carnelian, steatite, and metals by establishing specific settlements (such as Nageshwar, Balakot, Shortughai, and Lothal) and sending expeditions to areas like the Khetri region of Rajasthan and south India, while also trading overseas with regions like Oman and Mesopotamia. [Class 12, Ch. 1, p. 12] [Class 12, Ch. 1, p. 14]\n\nIn contrast, Mesopotamian urban trade relied heavily on internal river transport along the Euphrates and natural canals connecting large and small settlements, with cities like Mari strategically positioned on the Euphrates to tax boats carrying goods such as wood, copper, tin, oil, wine, and stone between the south and mineral-rich uplands. [Class 11, Ch. 1, p. 13] [Class 11, Ch. 1, p. 24]",
+      "assessment": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "abstained": false
+      },
+      "answer_status": "scored",
+      "answer_latency_ms": 2831.1
+    },
+    {
+      "question_id": "ncert-21",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 12, Ch. 2, p. 51]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 16]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": "The provided evidence does not contain information about Harappan cities to provide a comparison with Mesopotamian cities like Ur and Mari. [Class 11, Ch. 1, p. 13] [Class 11, Ch. 1, p. 16] [Class 11, Ch. 1, p. 21] [Class 12, Ch. 2, p. 51]",
+      "assessment": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0,
+        "abstained": true
+      },
+      "answer_status": "scored",
+      "answer_latency_ms": 1148.2
+    },
+    {
+      "question_id": "ncert-21",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 12, Ch. 2, p. 43]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-22",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 25]",
+        "[Class 11, Ch. 1, p. 14]",
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 13]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": "The retrieved NCERT passages and figures do not provide enough evidence to answer this question.",
+      "assessment": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "abstained": true
+      },
+      "answer_status": "scored",
+      "answer_latency_ms": 1623.1
+    },
+    {
+      "question_id": "ncert-22",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 9]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 16]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": "Writing in Mesopotamia was used to keep records of transactions, such as lists of goods brought into or distributed from temples, because city life involved many people, different goods, and transactions occurring at different times. [Class 11, Ch. 1, p. 13]\n\nWriting was also used to store information, send messages afar, and serve as a sign of the superiority of Mesopotamian urban culture, as well as to facilitate trade and record-keeping organized by kingship. [Class 11, Ch. 1, p. 16]\n\nA sustained tradition of writing supported intellectual achievements, literature, administration, and schools where students read, copied tablets, and trained to become intellectuals. [Class 11, Ch. 1, p. 9] [Class 11, Ch. 1, p. 26]",
+      "assessment": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.5,
+        "abstained": false
+      },
+      "answer_status": "scored",
+      "answer_latency_ms": 1465.3
+    },
+    {
+      "question_id": "ncert-22",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 9]",
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 15]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 0.25,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-38",
+      "answerable": false,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 23]",
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 22]",
+        "[Class 11, Ch. 1, p. 15]",
+        "[Class 11, Ch. 1, p. 14]"
+      ],
+      "recall": null,
+      "reciprocal_rank": null,
+      "answer": "The provided passages and figures do not contain information about the letter from Bahdi-Lim to Zimrilim or any advice regarding riding horses and proposed alternatives. [Class 11, Ch. 1, p. 23] [Class 11, Ch. 1, p. 28] [Class 11, Ch. 1, p. 22] [Class 11, Ch. 1, p. 15] [Class 11, Ch. 1, p. 14]",
+      "assessment": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "abstained": true
+      },
+      "answer_status": "scored",
+      "answer_latency_ms": 2749.9
+    },
+    {
+      "question_id": "ncert-38",
+      "answerable": false,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 22]",
+        "[Class 11, Ch. 1, p. 23]",
+        "[Class 11, Ch. 1, p. 22]",
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 2, p. 34]"
+      ],
+      "recall": null,
+      "reciprocal_rank": null,
+      "answer": "The retrieved NCERT passages and figures do not provide enough evidence to answer this question.",
+      "assessment": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "abstained": true
+      },
+      "answer_status": "scored",
+      "answer_latency_ms": 2153.4
+    }
+  ]
+}

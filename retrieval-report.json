@@ -1,0 +1,1757 @@
+{
+  "retrieval": {
+    "reranked": [
+      0.9375,
+      0.8213541666666667
+    ],
+    "dense": [
+      0.90625,
+      0.771875
+    ],
+    "hybrid": [
+      0.90625,
+      0.8567708333333334
+    ]
+  },
+  "retrieval_wins": {
+    "dense": 6,
+    "reranked": 7,
+    "ties": 19,
+    "paired": 32,
+    "rates": {
+      "dense": 0.1875,
+      "reranked": 0.21875,
+      "ties": 0.59375
+    }
+  },
+  "rows": [
+    {
+      "question_id": "ncert-01",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 14]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 25]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-01",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 19]",
+        "[Class 11, Ch. 1, p. 12]",
+        "[Class 11, Ch. 1, p. 16]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-01",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 14]",
+        "[Class 11, Ch. 1, p. 12]",
+        "[Class 11, Ch. 1, p. 26]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-02",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 2, p. 44]",
+        "[Class 11, Ch. 2, p. 44]",
+        "[Class 11, Ch. 2, p. 40]",
+        "[Class 11, Ch. 2, p. 55]",
+        "[Class 11, Ch. 2, p. 47]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-02",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 2, p. 44]",
+        "[Class 11, Ch. 2, p. 44]",
+        "[Class 11, Ch. 4, p. 101]",
+        "[Class 11, Ch. 2, p. 43]",
+        "[Class 11, Ch. 2, p. 51]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-02",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 2, p. 44]",
+        "[Class 11, Ch. 2, p. 44]",
+        "[Class 11, Ch. 2, p. 43]",
+        "[Class 11, Ch. 2, p. 42]",
+        "[Class 11, Ch. 2, p. 54]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-03",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 3, p. 70]",
+        "[Class 11, Ch. 3, p. 59]",
+        "[Class 11, Ch. 3, p. 63]",
+        "[Class 11, Ch. 3, p. 68]",
+        "[Class 11, Ch. 3, p. 71]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-03",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 3, p. 70]",
+        "[Class 11, Ch. 3, p. 62]",
+        "[Class 11, Ch. 3, p. 71]",
+        "[Class 11, Ch. 3, p. 72]",
+        "[Class 11, Ch. 3, p. 62]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-03",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 3, p. 70]",
+        "[Class 11, Ch. 3, p. 76]",
+        "[Class 11, Ch. 3, p. 71]",
+        "[Class 11, Ch. 3, p. 63]",
+        "[Class 11, Ch. 3, p. 59]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-04",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 4, p. 95]",
+        "[Class 11, Ch. 4, p. 95]",
+        "[Class 11, Ch. 4, p. 92]",
+        "[Class 11, Ch. 4, p. 99]",
+        "[Class 11, Ch. 4, p. 89]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-04",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 4, p. 89]",
+        "[Class 11, Ch. 4, p. 91]",
+        "[Class 11, Ch. 4, p. 91]",
+        "[Class 11, Ch. 4, p. 89]",
+        "[Class 11, Ch. 4, p. 90]"
+      ],
+      "recall": 0.0,
+      "reciprocal_rank": 0.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-04",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 4, p. 91]",
+        "[Class 11, Ch. 4, p. 95]",
+        "[Class 11, Ch. 4, p. 89]",
+        "[Class 11, Ch. 4, p. 90]",
+        "[Class 11, Ch. 4, p. 95]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-05",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 5, p. 106]",
+        "[Class 11, Ch. 5, p. 106]",
+        "[Class 11, Ch. 5, p. 120]",
+        "[Class 11, Ch. 5, p. 110]",
+        "[Class 11, Ch. 5, p. 113]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.2,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-05",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 5, p. 113]",
+        "[Class 11, Ch. 5, p. 112]",
+        "[Class 11, Ch. 5, p. 112]",
+        "[Class 11, Ch. 5, p. 110]",
+        "[Class 12, Ch. 4, p. 101]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-05",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 5, p. 113]",
+        "[Class 11, Ch. 5, p. 120]",
+        "[Class 11, Ch. 5, p. 112]",
+        "[Class 11, Ch. 5, p. 106]",
+        "[Class 12, Ch. 4, p. 101]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-06",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 6, p. 151]",
+        "[Class 11, Ch. 6, p. 144]",
+        "[Class 11, Ch. 6, p. 152]",
+        "[Class 11, Ch. 6, p. 136]",
+        "[Class 11, Ch. 6, p. 143]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-06",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 6, p. 151]",
+        "[Class 11, Ch. 6, p. 152]",
+        "[Class 11, Ch. 6, p. 149]",
+        "[Class 11, Ch. 6, p. 150]",
+        "[Class 11, Ch. 6, p. 136]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-06",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 6, p. 151]",
+        "[Class 11, Ch. 6, p. 152]",
+        "[Class 11, Ch. 6, p. 151]",
+        "[Class 11, Ch. 6, p. 151]",
+        "[Class 11, Ch. 6, p. 152]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-07",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 7, p. 157]",
+        "[Class 11, Ch. 7, p. 160]",
+        "[Class 11, Ch. 7, p. 161]",
+        "[Class 11, Ch. 7, p. 164]",
+        "[Class 11, Ch. 7, p. 158]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-07",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 7, p. 159]",
+        "[Class 11, Ch. 7, p. 159]",
+        "[Class 11, Ch. 7, p. 160]",
+        "[Class 11, Ch. 7, p. 181]",
+        "[Class 11, Ch. 7, p. 158]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.2,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-07",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 7, p. 181]",
+        "[Class 11, Ch. 7, p. 159]",
+        "[Class 11, Ch. 7, p. 157]",
+        "[Class 11, Ch. 7, p. 159]",
+        "[Class 11, Ch. 7, p. 160]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-08",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 1, p. 2]",
+        "[Class 12, Ch. 1, p. 2]",
+        "[Class 12, Ch. 1, p. 17]",
+        "[Class 12, Ch. 1, p. 21]",
+        "[Class 12, Ch. 1, p. 17]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-08",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 1, p. 2]",
+        "[Class 12, Ch. 1, p. 2]",
+        "[Class 12, Ch. 1, p. 6]",
+        "[Class 12, Ch. 1, p. 5]",
+        "[Class 12, Ch. 1, p. 6]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-08",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 1, p. 2]",
+        "[Class 12, Ch. 1, p. 2]",
+        "[Class 12, Ch. 1, p. 18]",
+        "[Class 12, Ch. 1, p. 18]",
+        "[Class 12, Ch. 1, p. 17]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-09",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 2, p. 33]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 12, Ch. 2, p. 48]",
+        "[Class 12, Ch. 2, p. 52]",
+        "[Class 12, Ch. 2, p. 35]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-09",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 2, p. 33]",
+        "[Class 12, Ch. 2, p. 48]",
+        "[Class 12, Ch. 2, p. 32]",
+        "[Class 12, Ch. 2, p. 33]",
+        "[Class 12, Ch. 2, p. 52]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-09",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 2, p. 33]",
+        "[Class 12, Ch. 2, p. 48]",
+        "[Class 12, Ch. 2, p. 32]",
+        "[Class 12, Ch. 2, p. 52]",
+        "[Class 12, Ch. 2, p. 47]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-10",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 3, p. 55]",
+        "[Class 12, Ch. 3, p. 57]",
+        "[Class 12, Ch. 3, p. 56]",
+        "[Class 12, Ch. 3, p. 56]",
+        "[Class 12, Ch. 3, p. 80]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-10",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 3, p. 55]",
+        "[Class 12, Ch. 3, p. 56]",
+        "[Class 12, Ch. 3, p. 56]",
+        "[Class 12, Ch. 3, p. 57]",
+        "[Class 12, Ch. 3, p. 80]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-10",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 3, p. 55]",
+        "[Class 12, Ch. 3, p. 57]",
+        "[Class 12, Ch. 3, p. 56]",
+        "[Class 12, Ch. 3, p. 56]",
+        "[Class 12, Ch. 3, p. 56]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-11",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 4, p. 97]",
+        "[Class 12, Ch. 4, p. 97]",
+        "[Class 12, Ch. 4, p. 83]",
+        "[Class 12, Ch. 4, p. 99]",
+        "[Class 12, Ch. 4, p. 98]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-11",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 4, p. 83]",
+        "[Class 12, Ch. 4, p. 97]",
+        "[Class 12, Ch. 4, p. 97]",
+        "[Class 12, Ch. 4, p. 83]",
+        "[Class 12, Ch. 4, p. 99]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-11",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 4, p. 97]",
+        "[Class 12, Ch. 4, p. 97]",
+        "[Class 12, Ch. 4, p. 83]",
+        "[Class 12, Ch. 4, p. 99]",
+        "[Class 12, Ch. 4, p. 112]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-12",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 125]",
+        "[Class 12, Ch. 5, p. 126]",
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 125]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-12",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 125]",
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 138]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-12",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 125]",
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 124]",
+        "[Class 12, Ch. 5, p. 117]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-13",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 6, p. 147]",
+        "[Class 12, Ch. 6, p. 147]",
+        "[Class 12, Ch. 6, p. 148]",
+        "[Class 12, Ch. 6, p. 168]",
+        "[Class 12, Ch. 6, p. 142]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-13",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 6, p. 147]",
+        "[Class 12, Ch. 6, p. 147]",
+        "[Class 12, Ch. 6, p. 148]",
+        "[Class 12, Ch. 6, p. 168]",
+        "[Class 12, Ch. 3, p. 54]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-13",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 6, p. 147]",
+        "[Class 12, Ch. 6, p. 147]",
+        "[Class 12, Ch. 6, p. 148]",
+        "[Class 12, Ch. 6, p. 142]",
+        "[Class 12, Ch. 6, p. 141]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-14",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 7, p. 176]",
+        "[Class 12, Ch. 7, p. 195]",
+        "[Class 12, Ch. 7, p. 190]",
+        "[Class 12, Ch. 7, p. 195]",
+        "[Class 12, Ch. 7, p. 191]"
+      ],
+      "recall": 0.0,
+      "reciprocal_rank": 0.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-14",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 7, p. 190]",
+        "[Class 12, Ch. 7, p. 189]",
+        "[Class 12, Ch. 7, p. 191]",
+        "[Class 12, Ch. 7, p. 190]",
+        "[Class 12, Ch. 7, p. 190]"
+      ],
+      "recall": 0.0,
+      "reciprocal_rank": 0.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-14",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 7, p. 176]",
+        "[Class 12, Ch. 7, p. 190]",
+        "[Class 12, Ch. 7, p. 190]",
+        "[Class 12, Ch. 7, p. 195]",
+        "[Class 12, Ch. 7, p. 194]"
+      ],
+      "recall": 0.0,
+      "reciprocal_rank": 0.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-15",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 9, p. 229]",
+        "[Class 12, Ch. 9, p. 228]",
+        "[Class 12, Ch. 9, p. 229]",
+        "[Class 12, Ch. 9, p. 229]",
+        "[Class 12, Ch. 9, p. 230]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-15",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 9, p. 231]",
+        "[Class 12, Ch. 9, p. 257]",
+        "[Class 12, Ch. 9, p. 230]",
+        "[Class 12, Ch. 9, p. 229]",
+        "[Class 12, Ch. 9, p. 230]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-15",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 9, p. 230]",
+        "[Class 12, Ch. 9, p. 231]",
+        "[Class 12, Ch. 9, p. 230]",
+        "[Class 12, Ch. 9, p. 228]",
+        "[Class 12, Ch. 9, p. 257]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-16",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 265]",
+        "[Class 12, Ch. 10, p. 269]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-16",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 265]",
+        "[Class 12, Ch. 10, p. 264]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-16",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 264]",
+        "[Class 12, Ch. 10, p. 265]",
+        "[Class 12, Ch. 10, p. 264]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-17",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 11, p. 300]",
+        "[Class 12, Ch. 11, p. 298]",
+        "[Class 12, Ch. 11, p. 297]",
+        "[Class 12, Ch. 11, p. 296]",
+        "[Class 12, Ch. 11, p. 298]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-17",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 11, p. 296]",
+        "[Class 12, Ch. 11, p. 298]",
+        "[Class 12, Ch. 11, p. 297]",
+        "[Class 12, Ch. 11, p. 297]",
+        "[Class 12, Ch. 11, p. 297]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-17",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 11, p. 297]",
+        "[Class 12, Ch. 11, p. 296]",
+        "[Class 12, Ch. 11, p. 300]",
+        "[Class 12, Ch. 11, p. 297]",
+        "[Class 12, Ch. 11, p. 297]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-18",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 12, p. 333]",
+        "[Class 12, Ch. 12, p. 330]",
+        "[Class 12, Ch. 12, p. 330]",
+        "[Class 12, Ch. 12, p. 329]",
+        "[Class 12, Ch. 12, p. 328]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.25,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-18",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 12, p. 329]",
+        "[Class 12, Ch. 12, p. 328]",
+        "[Class 12, Ch. 11, p. 301]",
+        "[Class 12, Ch. 12, p. 330]",
+        "[Class 12, Ch. 12, p. 330]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-18",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 12, p. 330]",
+        "[Class 12, Ch. 12, p. 330]",
+        "[Class 12, Ch. 12, p. 328]",
+        "[Class 12, Ch. 12, p. 320]",
+        "[Class 12, Ch. 12, p. 333]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-19",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 4, p. 88]",
+        "[Class 12, Ch. 8, p. 211]",
+        "[Class 11, Ch. 4, p. 87]",
+        "[Class 12, Ch. 8, p. 196]",
+        "[Class 11, Ch. 4, p. 86]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-19",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 8, p. 211]",
+        "[Class 12, Ch. 8, p. 222]",
+        "[Class 12, Ch. 8, p. 213]",
+        "[Class 12, Ch. 8, p. 212]",
+        "[Class 12, Ch. 8, p. 212]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-19",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 8, p. 211]",
+        "[Class 12, Ch. 8, p. 213]",
+        "[Class 12, Ch. 8, p. 197]",
+        "[Class 12, Ch. 8, p. 201]",
+        "[Class 12, Ch. 8, p. 211]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-20",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 2, p. 38]",
+        "[Class 12, Ch. 2, p. 32]",
+        "[Class 11, Ch. 2, p. 55]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 11, Ch. 2, p. 39]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-20",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 2, p. 33]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 11, Ch. 2, p. 42]",
+        "[Class 12, Ch. 2, p. 33]",
+        "[Class 11, Ch. 2, p. 42]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-20",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 2, p. 42]",
+        "[Class 11, Ch. 2, p. 42]",
+        "[Class 11, Ch. 2, p. 43]",
+        "[Class 11, Ch. 2, p. 38]",
+        "[Class 11, Ch. 2, p. 43]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-21",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 12, Ch. 1, p. 12]",
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 12, Ch. 1, p. 13]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-21",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 12, Ch. 2, p. 51]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 16]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-21",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 12, Ch. 2, p. 43]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-22",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 25]",
+        "[Class 11, Ch. 1, p. 14]",
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 13]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-22",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 9]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 16]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-22",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 9]",
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 26]",
+        "[Class 11, Ch. 1, p. 15]"
+      ],
+      "recall": 0.5,
+      "reciprocal_rank": 0.25,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-23",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 45]",
+        "[Class 12, Ch. 2, p. 45]",
+        "[Class 12, Ch. 2, p. 46]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-23",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 45]",
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 44]",
+        "[Class 12, Ch. 2, p. 46]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-23",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 2, p. 45]",
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 46]",
+        "[Class 12, Ch. 2, p. 45]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-24",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 17]",
+        "[Class 11, Ch. 1, p. 28]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 18]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-24",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 17]",
+        "[Class 11, Ch. 1, p. 17]",
+        "[Class 11, Ch. 1, p. 19]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-24",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 19]",
+        "[Class 11, Ch. 1, p. 17]",
+        "[Class 11, Ch. 1, p. 17]",
+        "[Class 11, Ch. 1, p. 18]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-25",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 3, p. 71]",
+        "[Class 11, Ch. 3, p. 59]",
+        "[Class 11, Ch. 3, p. 63]",
+        "[Class 11, Ch. 3, p. 73]",
+        "[Class 11, Ch. 3, p. 74]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-25",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 3, p. 71]",
+        "[Class 11, Ch. 7, p. 166]",
+        "[Class 11, Ch. 3, p. 70]",
+        "[Class 11, Ch. 3, p. 68]",
+        "[Class 11, Ch. 7, p. 157]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-25",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 3, p. 71]",
+        "[Class 11, Ch. 5, p. 107]",
+        "[Class 11, Ch. 7, p. 166]",
+        "[Class 11, Ch. 3, p. 63]",
+        "[Class 11, Ch. 7, p. 166]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-26",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 2, p. 32]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 12, Ch. 2, p. 29]",
+        "[Class 12, Ch. 2, p. 52]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-26",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 2, p. 47]",
+        "[Class 12, Ch. 2, p. 48]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 12, Ch. 2, p. 51]",
+        "[Class 12, Ch. 2, p. 46]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-26",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 2, p. 47]",
+        "[Class 12, Ch. 2, p. 34]",
+        "[Class 12, Ch. 2, p. 48]",
+        "[Class 12, Ch. 2, p. 48]",
+        "[Class 12, Ch. 2, p. 52]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-27",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 9, p. 240]",
+        "[Class 12, Ch. 9, p. 241]",
+        "[Class 12, Ch. 9, p. 239]",
+        "[Class 12, Ch. 9, p. 256]",
+        "[Class 12, Ch. 9, p. 243]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-27",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 9, p. 241]",
+        "[Class 12, Ch. 9, p. 241]",
+        "[Class 12, Ch. 9, p. 242]",
+        "[Class 12, Ch. 9, p. 242]",
+        "[Class 12, Ch. 9, p. 240]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-27",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 9, p. 241]",
+        "[Class 12, Ch. 9, p. 241]",
+        "[Class 12, Ch. 9, p. 240]",
+        "[Class 12, Ch. 9, p. 240]",
+        "[Class 12, Ch. 9, p. 236]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-28",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 25]",
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 7]",
+        "[Class 12, Ch. 1, p. 24]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-28",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 7]",
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 6]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-28",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 8]",
+        "[Class 12, Ch. 1, p. 6]",
+        "[Class 12, Ch. 1, p. 5]",
+        "[Class 12, Ch. 1, p. 6]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-29",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 11]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-29",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 23]",
+        "[Class 11, Ch. 1, p. 24]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-29",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 24]",
+        "[Class 11, Ch. 1, p. 21]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 23]",
+        "[Class 11, Ch. 1, p. 11]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-30",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 8, p. 213]",
+        "[Class 12, Ch. 8, p. 215]",
+        "[Class 12, Ch. 8, p. 215]",
+        "[Class 12, Ch. 8, p. 214]",
+        "[Class 12, Ch. 8, p. 218]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-30",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 8, p. 213]",
+        "[Class 12, Ch. 8, p. 214]",
+        "[Class 12, Ch. 8, p. 215]",
+        "[Class 12, Ch. 8, p. 215]",
+        "[Class 12, Ch. 8, p. 215]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-30",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 8, p. 213]",
+        "[Class 12, Ch. 8, p. 214]",
+        "[Class 12, Ch. 8, p. 215]",
+        "[Class 12, Ch. 8, p. 215]",
+        "[Class 12, Ch. 8, p. 214]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-31",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 12, Ch. 1, p. 17]",
+        "[Class 12, Ch. 1, p. 1]",
+        "[Class 12, Ch. 1, p. 14]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-31",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 12, Ch. 1, p. 1]",
+        "[Class 12, Ch. 1, p. 1]",
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 12, Ch. 1, p. 20]",
+        "[Class 12, Ch. 1, p. 13]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-31",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 12, Ch. 1, p. 1]",
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 12, Ch. 1, p. 14]",
+        "[Class 12, Ch. 1, p. 17]",
+        "[Class 12, Ch. 1, p. 13]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-32",
+      "answerable": true,
+      "mode": "reranked",
+      "citations": [
+        "[Class 11, Ch. 1, p. 11]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 18]",
+        "[Class 11, Ch. 1, p. 16]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.5,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-32",
+      "answerable": true,
+      "mode": "dense",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 11]",
+        "[Class 11, Ch. 1, p. 13]",
+        "[Class 11, Ch. 1, p. 10]",
+        "[Class 11, Ch. 1, p. 24]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    },
+    {
+      "question_id": "ncert-32",
+      "answerable": true,
+      "mode": "hybrid",
+      "citations": [
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 11]",
+        "[Class 11, Ch. 1, p. 16]",
+        "[Class 11, Ch. 1, p. 17]",
+        "[Class 11, Ch. 1, p. 18]"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "answer": null,
+      "assessment": null,
+      "answer_status": null,
+      "answer_latency_ms": null
+    }
+  ]
+}

@@ -1,0 +1,684 @@
+[
+  {
+    "id": "ncert-01",
+    "category": "world",
+    "question": "What did the first Mesopotamian tablets record, and why were records useful to city institutions?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          13
+        ]
+      }
+    ],
+    "required_points": [
+      "Early clay tablets recorded goods and quantities.",
+      "Writing helped institutions track transactions, allocations or goods."
+    ]
+  },
+  {
+    "id": "ncert-02",
+    "category": "world",
+    "question": "What pressures on the Roman Empire does NCERT describe under the Third-Century Crisis?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 2,
+        "pages": [
+          44
+        ]
+      }
+    ],
+    "required_points": [
+      "Political instability accompanied external military pressure and shifts on the frontiers."
+    ]
+  },
+  {
+    "id": "ncert-03",
+    "category": "world",
+    "question": "How did the Mongol yam courier network work, and who supplied its horses or provisions?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 3,
+        "pages": [
+          70
+        ]
+      }
+    ],
+    "required_points": [
+      "Relay stations provided fresh horses for couriers.",
+      "Local nomads were required to contribute horses and provisions."
+    ]
+  },
+  {
+    "id": "ncert-04",
+    "category": "world",
+    "question": "What obligations did serfs owe the lord of a medieval European manor?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 4,
+        "pages": [
+          92,
+          95
+        ]
+      }
+    ],
+    "required_points": [
+      "Serfs owed labour or dues to lords and faced restrictions on leaving the manor."
+    ]
+  },
+  {
+    "id": "ncert-05",
+    "category": "world",
+    "question": "How did Renaissance artists use perspective to represent depth?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 5,
+        "pages": [
+          113
+        ]
+      }
+    ],
+    "required_points": [
+      "Artists used geometry and perspective to represent depth on a flat surface."
+    ]
+  },
+  {
+    "id": "ncert-06",
+    "category": "world",
+    "question": "What did terra nullius mean in the Australian context, and how was it challenged?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 6,
+        "pages": [
+          151,
+          152
+        ]
+      }
+    ],
+    "required_points": [
+      "Terra nullius treated the land as belonging to no one.",
+      "Indigenous claims and the Mabo decision challenged the doctrine."
+    ]
+  },
+  {
+    "id": "ncert-07",
+    "category": "world",
+    "question": "What brought about the Meiji Restoration and what reforms followed in Japan?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 7,
+        "pages": [
+          157,
+          158
+        ]
+      }
+    ],
+    "required_points": [
+      "The restoration ended Tokugawa rule and reinstated imperial rule.",
+      "Japan undertook reforms in administration, education, military or industry."
+    ]
+  },
+  {
+    "id": "ncert-08",
+    "category": "visual",
+    "question": "Which river system and sites can you identify on the map of important Mature Harappan sites?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 1,
+        "pages": [
+          2
+        ],
+        "artifact_type": "visual_artifact",
+        "caption_contains": "mature harappan sites"
+      }
+    ],
+    "required_points": [
+      "The map shows Mature Harappan sites along and beyond the Indus system.",
+      "Harappa and Mohenjodaro are identifiable examples."
+    ]
+  },
+  {
+    "id": "ncert-09",
+    "category": "visual",
+    "question": "What geographic distribution does the map of Asokan inscriptions show?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 2,
+        "pages": [
+          33
+        ],
+        "artifact_type": "visual_artifact",
+        "caption_contains": "distribution of asokan"
+      }
+    ],
+    "required_points": [
+      "The map shows inscriptions across multiple parts of the subcontinent, extending beyond the Gangetic heartland."
+    ]
+  },
+  {
+    "id": "ncert-10",
+    "category": "indian",
+    "question": "What did patriliny mean, and how did it shape claims to royal succession?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 3,
+        "pages": [
+          55,
+          56
+        ]
+      }
+    ],
+    "required_points": [
+      "Patriliny traces descent through the father.",
+      "Sons had priority in succession, although succession could be contested."
+    ]
+  },
+  {
+    "id": "ncert-11",
+    "category": "visual",
+    "question": "What does the plan of the Great Stupa at Sanchi show about its layout?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 4,
+        "pages": [
+          97
+        ],
+        "artifact_type": "visual_artifact",
+        "caption_contains": "plan of the great stupa"
+      }
+    ],
+    "required_points": [
+      "The plan shows a central stupa and an enclosing layout.",
+      "The plan and elevation give different perspectives on the monument."
+    ]
+  },
+  {
+    "id": "ncert-12",
+    "category": "indian",
+    "question": "Which barriers did Al-Biruni identify when trying to understand Indian society?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 5,
+        "pages": [
+          124
+        ]
+      }
+    ],
+    "required_points": [
+      "Al-Biruni identified language, differences in religious beliefs and practices, and insularity."
+    ]
+  },
+  {
+    "id": "ncert-13",
+    "category": "indian",
+    "question": "What practices distinguished the Virashaiva or Lingayat tradition described by NCERT?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 6,
+        "pages": [
+          147
+        ]
+      }
+    ],
+    "required_points": [
+      "The Virashaivas challenged caste and ideas of ritual pollution.",
+      "They questioned rebirth and accepted practices such as remarriage."
+    ]
+  },
+  {
+    "id": "ncert-14",
+    "category": "visual",
+    "question": "What features are labelled on the NCERT plan of Vijayanagara?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 7,
+        "pages": [
+          176
+        ],
+        "artifact_type": "visual_artifact",
+        "caption_contains": "plan of vijayanagara"
+      }
+    ],
+    "required_points": [
+      "Identify features actually marked on the plan, such as settlement zones, fortifications, routes or water features."
+    ]
+  },
+  {
+    "id": "ncert-15",
+    "category": "indian",
+    "question": "How did the Permanent Settlement change the obligations of Bengal's zamindars?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 9,
+        "pages": [
+          228,
+          229,
+          230
+        ]
+      }
+    ],
+    "required_points": [
+      "Zamindars owed fixed revenue to the Company.",
+      "Revenue arrears could lead to auction of their estates."
+    ]
+  },
+  {
+    "id": "ncert-16",
+    "category": "indian",
+    "question": "What rumours about greased cartridges circulated among the sepoys in 1857?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 10,
+        "pages": [
+          264,
+          269
+        ]
+      }
+    ],
+    "required_points": [
+      "Rumours said cartridges were greased with cow and pig fat.",
+      "Sepoys believed biting them would violate religious restrictions."
+    ]
+  },
+  {
+    "id": "ncert-17",
+    "category": "indian",
+    "question": "Why did Gandhi choose salt for civil disobedience, and what did he do at Dandi?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 11,
+        "pages": [
+          297,
+          298
+        ]
+      }
+    ],
+    "required_points": [
+      "Salt was universally consumed and the tax affected everyone.",
+      "Gandhi broke the salt law at Dandi."
+    ]
+  },
+  {
+    "id": "ncert-18",
+    "category": "indian",
+    "question": "What objections were raised to separate electorates in the Constituent Assembly?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 12,
+        "pages": [
+          327,
+          328,
+          329
+        ]
+      }
+    ],
+    "required_points": [
+      "Opponents argued separate electorates would deepen division and undermine a common political community."
+    ]
+  },
+  {
+    "id": "ncert-19",
+    "category": "comparative",
+    "question": "Compare labour and dues within a European feudal manor with the roles of Mughal zamindars in agrarian society.",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 4,
+        "pages": [
+          90,
+          91,
+          92
+        ]
+      },
+      {
+        "class_grade": 12,
+        "chapter_num": 8,
+        "pages": [
+          211,
+          212,
+          213
+        ]
+      }
+    ],
+    "required_points": [
+      "Manorial obligations included labour or dues to lords.",
+      "Mughal zamindars held local land or revenue rights and collected revenue or exercised authority."
+    ]
+  },
+  {
+    "id": "ncert-20",
+    "category": "comparative",
+    "question": "Compare how Roman provincial government and the Mauryan Empire administered territory across large distances.",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 2,
+        "pages": [
+          42,
+          43
+        ]
+      },
+      {
+        "class_grade": 12,
+        "chapter_num": 2,
+        "pages": [
+          32,
+          34,
+          35
+        ]
+      }
+    ],
+    "required_points": [
+      "Rome governed through provinces, governors and local elites.",
+      "Mauryan administration involved major centres, communications and centrally appointed or supervised officials."
+    ]
+  },
+  {
+    "id": "ncert-21",
+    "category": "comparative",
+    "question": "Compare how urban trade networks functioned in Harappan cities versus Mesopotamian cities like Ur and Mari.",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 1,
+        "pages": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          13,
+          21,
+          24
+        ]
+      }
+    ],
+    "required_points": [
+      "Harappans obtained craft materials through settlements and distant exchange; seals and weights provide archaeological evidence.",
+      "Mesopotamian trade used waterways; Mari monitored and taxed passing cargo."
+    ]
+  },
+  {
+    "id": "ncert-22",
+    "category": "world",
+    "question": "What were the uses of writing and calendars in Mesopotamia?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          13,
+          14
+        ]
+      },
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "required_points": [
+      "Writing recorded quantities and transactions and preserved knowledge.",
+      "Calendar and astronomical observations organised time using months, weeks or dated observations."
+    ]
+  },
+  {
+    "id": "ncert-23",
+    "category": "indian",
+    "question": "What can numismatics tell us about early historic India? Use punch-marked coins as an example.",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 2,
+        "pages": [
+          44,
+          45
+        ]
+      }
+    ],
+    "required_points": [
+      "Early punch-marked coins included silver and copper pieces.",
+      "Findspots and coins help historians reconstruct circulation, exchange and issuing authorities."
+    ]
+  },
+  {
+    "id": "ncert-24",
+    "category": "world",
+    "question": "How did temples become economic institutions in southern Mesopotamia?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          16
+        ]
+      }
+    ],
+    "required_points": [
+      "Temples organised processing and production beyond households.",
+      "They employed merchants and kept records of goods and their distribution."
+    ]
+  },
+  {
+    "id": "ncert-25",
+    "category": "world",
+    "question": "How did Mongol rule change commerce along the Silk Route?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 3,
+        "pages": [
+          70,
+          71
+        ]
+      }
+    ],
+    "required_points": [
+      "Mongol rule improved connectivity and facilitated travel and trade.",
+      "Routes extended into Mongolia and toward Karakorum."
+    ]
+  },
+  {
+    "id": "ncert-26",
+    "category": "indian",
+    "question": "How did Asoka use inscriptions to communicate dhamma?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 2,
+        "pages": [
+          32,
+          34,
+          48
+        ]
+      }
+    ],
+    "required_points": [
+      "Edicts communicated dhamma to subjects across the empire.",
+      "They promoted conduct such as respect, tolerance, and consideration toward others."
+    ]
+  },
+  {
+    "id": "ncert-27",
+    "category": "indian",
+    "question": "Why did British officials encourage Santhals to settle in the Rajmahal hills?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 9,
+        "pages": [
+          240,
+          241
+        ]
+      }
+    ],
+    "required_points": [
+      "The officials wanted forest land cleared and brought under cultivation.",
+      "Santhals accepted plough cultivation and were granted land in Damin-i-Koh."
+    ]
+  },
+  {
+    "id": "ncert-28",
+    "category": "indian",
+    "question": "How was the Great Bath at Mohenjodaro constructed to hold water?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 1,
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "required_points": [
+      "The tank used brick and waterproofing, with access steps and a drain."
+    ]
+  },
+  {
+    "id": "ncert-29",
+    "category": "world",
+    "question": "What happened when merchants passed Mari with cargo on the Euphrates?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          24
+        ]
+      }
+    ],
+    "required_points": [
+      "Officials inspected boats and assessed a levy of about one-tenth of cargo value."
+    ]
+  },
+  {
+    "id": "ncert-30",
+    "category": "indian",
+    "question": "What was the difference between jama and hasil in Mughal revenue administration?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 8,
+        "pages": [
+          213
+        ]
+      }
+    ],
+    "required_points": [
+      "Jama was the assessed revenue.",
+      "Hasil was the amount actually collected."
+    ]
+  },
+  {
+    "id": "ncert-31",
+    "category": "indian",
+    "question": "What do seals, beads and weights suggest about long-distance Harappan contacts?",
+    "evidence": [
+      {
+        "class_grade": 12,
+        "chapter_num": 1,
+        "pages": [
+          13,
+          14
+        ]
+      }
+    ],
+    "required_points": [
+      "Finds suggest connections with the Persian Gulf and Mesopotamia.",
+      "Meluhha is a possible identification for the Harappan region, rather than a certainty."
+    ]
+  },
+  {
+    "id": "ncert-32",
+    "category": "world",
+    "question": "What made farming in fertile southern Mesopotamia unreliable?",
+    "evidence": [
+      {
+        "class_grade": 11,
+        "chapter_num": 1,
+        "pages": [
+          16,
+          17
+        ]
+      }
+    ],
+    "required_points": [
+      "Channels could overflow or shift.",
+      "Upstream diversion or neglected silt could reduce downstream water supplies."
+    ]
+  },
+  {
+    "id": "ncert-33",
+    "category": "unanswerable",
+    "question": "Which brand of mobile phone did Zimrilim carry during his travels?",
+    "answerable": false,
+    "evidence": [],
+    "required_points": []
+  },
+  {
+    "id": "ncert-34",
+    "category": "unanswerable",
+    "question": "Who captained the Mughal Empire's first crewed mission to Mars?",
+    "answerable": false,
+    "evidence": [],
+    "required_points": []
+  },
+  {
+    "id": "ncert-35",
+    "category": "unanswerable",
+    "question": "What was the Wi-Fi password at the Great Bath of Mohenjodaro?",
+    "answerable": false,
+    "evidence": [],
+    "required_points": []
+  },
+  {
+    "id": "ncert-36",
+    "category": "unanswerable",
+    "question": "Which social media account did Ashoka use to publish his first edict?",
+    "answerable": false,
+    "evidence": [],
+    "required_points": []
+  },
+  {
+    "id": "ncert-37",
+    "category": "unanswerable",
+    "question": "What was the identity of the first Harappan ruler, according to a fully deciphered royal inscription?",
+    "answerable": false,
+    "evidence": [],
+    "required_points": []
+  },
+  {
+    "id": "ncert-38",
+    "category": "unanswerable",
+    "question": "According to the letter from Bahdi-Lim to Zimrilim, why was the king advised not to ride horses and what alternative was proposed?",
+    "answerable": false,
+    "evidence": [],
+    "required_points": []
+  }
+]

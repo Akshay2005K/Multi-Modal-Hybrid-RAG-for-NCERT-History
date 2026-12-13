@@ -1,0 +1,1812 @@
+{
+  "benchmark_questions": 38,
+  "expected_answer_scores": 76,
+  "answer_model": "gemini-3.5-flash-lite",
+  "judge_model": "qwen3-vl:2b-instruct",
+  "retrieval_baseline": {
+    "reranked": [
+      0.9375,
+      0.8213541666666667
+    ],
+    "dense": [
+      0.90625,
+      0.771875
+    ],
+    "hybrid": [
+      0.90625,
+      0.8567708333333334
+    ]
+  },
+  "retrieval_wins_baseline": {
+    "dense": 6,
+    "reranked": 7,
+    "ties": 19,
+    "paired": 32,
+    "rates": {
+      "dense": 0.1875,
+      "reranked": 0.21875,
+      "ties": 0.59375
+    }
+  },
+  "answer_quality": {
+    "dense": {
+      "attempted_or_skipped": 38,
+      "scored": 38,
+      "faithfulness": 0.9655172413793104,
+      "answer_relevancy": 0.875,
+      "abstention_accuracy": 1,
+      "answerable_scored": 32,
+      "unanswerable_scored": 6
+    },
+    "reranked": {
+      "attempted_or_skipped": 38,
+      "scored": 37,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9032258064516129,
+      "abstention_accuracy": 0.8333333333333334,
+      "answerable_scored": 31,
+      "unanswerable_scored": 6
+    }
+  },
+  "answer_wins": {
+    "dense": 3,
+    "reranked": 3,
+    "ties": 31,
+    "paired": 37,
+    "rates": {
+      "dense": 0.08108108108108109,
+      "reranked": 0.08108108108108109,
+      "ties": 0.8378378378378378
+    }
+  },
+  "answer_statuses": {
+    "scored": 75,
+    "failed:AnswerFormatError": 1
+  },
+  "questions": {
+    "ncert-01": [
+      {
+        "question_id": "ncert-01",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 26]",
+          "[Class 11, Ch. 1, p. 19]",
+          "[Class 11, Ch. 1, p. 12]",
+          "[Class 11, Ch. 1, p. 16]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The first Mesopotamian tablets, written around 3200 BCE, recorded picture-like signs and numbers representing about 5,000 lists of goods such as oxen, fish, and bread loaves that were brought into or distributed from the temples of the southern city of Uruk. [Class 11, Ch. 1, p. 13]\n\nRecords were useful to city institutions because urban life involved transactions occurring at different times among many people involving a variety of goods, requiring society to keep track of these exchanges. [Class 11, Ch. 1, p. 13]\n\nAdditionally, urban economies with organized trade, storage, and the coordination of deliveries and specialized activities inherently necessitated the keeping of written records. [Class 11, Ch. 1, p. 12]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1268.9
+      },
+      {
+        "question_id": "ncert-01",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 26]",
+          "[Class 11, Ch. 1, p. 14]",
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 25]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The first Mesopotamian tablets, written around 3200 BCE, recorded about 5,000 lists of goods such as oxen, fish, bread loaves, grain, and boats using picture-like signs and numbers. These items represented goods brought into or distributed from the temples of the southern city of Uruk. [Class 11, Ch. 1, p. 13]\n\nWriting was useful and necessary for city institutions because urban life involved transactions occurring at different times, handled by many people, and including a wide variety of goods, which created a societal need to keep transaction records. [Class 11, Ch. 1, p. 13]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 4595.7
+      }
+    ],
+    "ncert-02": [
+      {
+        "question_id": "ncert-02",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 2, p. 44]",
+          "[Class 11, Ch. 2, p. 44]",
+          "[Class 11, Ch. 4, p. 101]",
+          "[Class 11, Ch. 2, p. 43]",
+          "[Class 11, Ch. 2, p. 51]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "During the Third-Century Crisis, the Roman Empire experienced severe internal strains characterized by simultaneous multi-front warfare beginning in the 230s. A new and aggressive Iranian dynasty, the Sasanians, emerged in 225 and rapidly expanded toward the Euphrates, with their ruler Shapur I claiming to have wiped out a Roman army of 60,000 and captured the eastern capital of Antioch. At the same time, Germanic tribal confederacies like the Alamanni, the Franks, and the Goths repeatedly invaded Roman frontiers along a line stretching from the Black Sea to the Alps and southern Germany between 233 and 280, forcing the Romans to abandon territories beyond the Danube and keeping emperors constantly fighting these groups. [Class 11, Ch. 2, p. 44]\n\nFurther evidence of the intense strains faced by the empire during this period is seen in the rapid political instability at the top, marked by a succession of 25 emperors in 47 years. [Class 11, Ch. 2, p. 44]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1527.7
+      },
+      {
+        "question_id": "ncert-02",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 2, p. 44]",
+          "[Class 11, Ch. 2, p. 44]",
+          "[Class 11, Ch. 2, p. 40]",
+          "[Class 11, Ch. 2, p. 55]",
+          "[Class 11, Ch. 2, p. 47]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Roman Empire experienced major internal strains in the third century, beginning from the 230s when it had to fight simultaneous wars on multiple fronts. [Class 11, Ch. 2, p. 44]\n\nAn aggressive new Iranian dynasty called the Sasanians emerged in 225 and rapidly expanded toward the Euphrates, with their ruler Shapur I claiming to have annihilated a Roman army of 60,000 and captured Antioch. [Class 11, Ch. 2, p. 44]\n\nGermanic tribal confederacies, notably the Alamanni, Franks, and Goths, repeatedly invaded Roman provinces stretching from the Black Sea to the Alps and southern Germany between 233 and 280, forcing Romans to abandon territory beyond the Danube and keeping emperors constantly fighting in the field. [Class 11, Ch. 2, p. 44]\n\nThe severe strains of this period are also reflected in the rapid succession of emperors, resulting in 25 emperors over a span of 47 years. [Class 11, Ch. 2, p. 44]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1355.5
+      }
+    ],
+    "ncert-03": [
+      {
+        "question_id": "ncert-03",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 3, p. 70]",
+          "[Class 11, Ch. 3, p. 62]",
+          "[Class 11, Ch. 3, p. 71]",
+          "[Class 11, Ch. 3, p. 72]",
+          "[Class 11, Ch. 3, p. 62]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Mongol yam courier network operated through a rapid communication system that stationed fresh mounts and dispatch riders at regularly spaced intervals in outposts across the regime. This network was initially established by Genghis Khan and was later refined after his death to maintain surprising speed and reliability, allowing the Great Khans to monitor developments across the entire continental landmass. [Class 11, Ch. 3, p. 70]\n\nThe provisions and horses required to maintain this communication network were supplied by the Mongol nomads, who contributed a tenth of their herds—consisting of either horses or other livestock—as a levy known as the qubcur tax. [Class 11, Ch. 3, p. 70]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1168.0
+      },
+      {
+        "question_id": "ncert-03",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 3, p. 70]",
+          "[Class 11, Ch. 3, p. 59]",
+          "[Class 11, Ch. 3, p. 63]",
+          "[Class 11, Ch. 3, p. 68]",
+          "[Class 11, Ch. 3, p. 71]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Mongol yam courier network operated through a rapid communication system that connected distant parts of the regime by placing fresh mounts and dispatch riders in outposts at regularly spaced distances. This system allowed the Great Khans to monitor developments across the entire continental landmass and surprised travelers with its speed and reliability. [Class 11, Ch. 3, p. 70]\n\nThe maintenance and provisions for this communication system were supplied by the Mongol nomads, who contributed a tenth of their herds consisting of either horses or livestock. This contribution was known as the qubcur tax, which the nomads willingly paid in exchange for the multiple benefits it provided. [Class 11, Ch. 3, p. 70]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1215.9
+      }
+    ],
+    "ncert-04": [
+      {
+        "question_id": "ncert-04",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 4, p. 89]",
+          "[Class 11, Ch. 4, p. 91]",
+          "[Class 11, Ch. 4, p. 91]",
+          "[Class 11, Ch. 4, p. 89]",
+          "[Class 11, Ch. 4, p. 90]"
+        ],
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "answer": "Serfs and tenant-peasants on a medieval European manor were required to cultivate the lord's private lands and fields. [Class 11, Ch. 4, p. 89]\n\nIn addition to working on the lord's lands and their own farms, peasants were expected to act as foot soldiers in battle when required. [Class 11, Ch. 4, p. 89]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1046.3
+      },
+      {
+        "question_id": "ncert-04",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 4, p. 95]",
+          "[Class 11, Ch. 4, p. 95]",
+          "[Class 11, Ch. 4, p. 92]",
+          "[Class 11, Ch. 4, p. 99]",
+          "[Class 11, Ch. 4, p. 89]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Serfs on a medieval European manor owed a large share of their agricultural produce from the lord's plots to the lord himself, and they were required to perform unpaid labor directly on the land belonging exclusively to the lord without receiving any wages. [Class 11, Ch. 4, p. 95]\n\nIn addition to agricultural work, serfs and peasant families had to provide other unpaid services such as digging ditches, gathering firewood, building fences, repairing roads and buildings, and performing household or craft tasks like spinning, weaving, candle-making, and wine-pressing for the lord's use. [Class 11, Ch. 4, p. 95]\n\nSerfs were bound to the estate and could not leave without the lord's permission, and they were restricted to using only the lord's designated facilities—such as his mill for grinding flour, his oven for baking bread, and his wine-presses for distilling wine and beer—at their own expense. [Class 11, Ch. 4, p. 95]\n\nFurthermore, the lord exerted control over personal matters by deciding whom a serf should marry or charging a fee to give his blessing to a serf's choice. [Class 11, Ch. 4, p. 95]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1468.2
+      }
+    ],
+    "ncert-05": [
+      {
+        "question_id": "ncert-05",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 5, p. 113]",
+          "[Class 11, Ch. 5, p. 112]",
+          "[Class 11, Ch. 5, p. 112]",
+          "[Class 11, Ch. 5, p. 110]",
+          "[Class 12, Ch. 4, p. 101]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Renaissance painters achieved a three-dimensional quality in their pictures by utilizing a knowledge of geometry to understand perspective and by observing the changing quality of light. [Class 11, Ch. 5, p. 113]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2766.0
+      },
+      {
+        "question_id": "ncert-05",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 5, p. 106]",
+          "[Class 11, Ch. 5, p. 106]",
+          "[Class 11, Ch. 5, p. 120]",
+          "[Class 11, Ch. 5, p. 110]",
+          "[Class 11, Ch. 5, p. 113]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.2,
+        "answer": "The provided evidence does not contain information on how Renaissance artists used perspective to represent depth. [Class 11, Ch. 5, p. 106] [Class 11, Ch. 5, p. 110] [Class 11, Ch. 5, p. 113] [Class 11, Ch. 5, p. 120]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1375.0
+      }
+    ],
+    "ncert-06": [
+      {
+        "question_id": "ncert-06",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 6, p. 151]",
+          "[Class 11, Ch. 6, p. 152]",
+          "[Class 11, Ch. 6, p. 149]",
+          "[Class 11, Ch. 6, p. 150]",
+          "[Class 11, Ch. 6, p. 136]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "In the Australian context, terra nullius was a term used by the government to mean that the land belonged to nobody. [Class 11, Ch. 6, p. 151]\n\nThis concept was challenged and legally invalidated in 1992 when the Australian High Court, in the Mabo case, declared terra nullius to be legally invalid and recognized native claims to land dating from before 1770. [Class 11, Ch. 6, p. 152]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3203.0
+      },
+      {
+        "question_id": "ncert-06",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 6, p. 151]",
+          "[Class 11, Ch. 6, p. 144]",
+          "[Class 11, Ch. 6, p. 152]",
+          "[Class 11, Ch. 6, p. 136]",
+          "[Class 11, Ch. 6, p. 143]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "In the Australian context, the government used the term terra nullius to mean that the land belonged to nobody. [Class 11, Ch. 6, p. 151]\n\nThis concept was challenged when public awareness grew from the 1970s regarding human rights and the absence of treaties with the native peoples, leading to inquiries and decisions that recognized the natives' historic and sacred bonds with the land. Ultimately, in 1992, the Australian High Court declared terra nullius to be legally invalid in the Mabo case, which recognized native claims to the land dating from before 1770. [Class 11, Ch. 6, p. 151] [Class 11, Ch. 6, p. 152]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1406.0
+      }
+    ],
+    "ncert-07": [
+      {
+        "question_id": "ncert-07",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 7, p. 159]",
+          "[Class 11, Ch. 7, p. 159]",
+          "[Class 11, Ch. 7, p. 160]",
+          "[Class 11, Ch. 7, p. 181]",
+          "[Class 11, Ch. 7, p. 158]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.2,
+        "answer": "The provided evidence text does not contain information about what specifically brought about the Meiji Restoration, though it notes that Commodore Perry was seen by the Japanese. [Class 11, Ch. 7, p. 158] [Class 11, Ch. 7, p. 159] [Class 11, Ch. 7, p. 160] [Class 11, Ch. 7, p. 181]\n\nFollowing the Meiji Restoration, Japan underwent extensive educational, administrative, military, legal, and economic reforms. A new school system introduced compulsory, nearly universal schooling with minimal tuition, combining Western models with an emphasis on Japanese history, modern ideas, loyalty, and moral culture under Ministry of Education control. [Class 11, Ch. 7, p. 159]\n\nAdministratively, the government altered old village and domain boundaries to integrate the nation, ensuring units had adequate revenue for schools, health facilities, and military recruitment centres. A modern military force was established, requiring all young men over twenty to perform military service, and placing the military and bureaucracy under the direct command of the emperor. [Class 11, Ch. 7, p. 159] [Class 11, Ch. 7, p. 160]\n\nA legal system was instituted to regulate political groups, meetings, and enforce strict censorship. Economically, funds were raised through agricultural taxes, a railway was built between Tokyo and Yokohama, modern banking was launched in 1872, and textile machinery and foreign experts were imported. [Class 11, Ch. 7, p. 159] [Class 11, Ch. 7, p. 160]\n\nMajor business organisations called zaibatsu, controlled by individual families, dominated the economy, while companies like Mitsubishi and Sumitomo received subsidies and tax benefits to develop Japanese shipbuilding and shipping. [Class 11, Ch. 7, p. 160]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3484.0
+      },
+      {
+        "question_id": "ncert-07",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 7, p. 157]",
+          "[Class 11, Ch. 7, p. 160]",
+          "[Class 11, Ch. 7, p. 161]",
+          "[Class 11, Ch. 7, p. 164]",
+          "[Class 11, Ch. 7, p. 158]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Meiji Restoration was brought about by internal discontent coinciding with external demands for trade and diplomatic relations, notably when the USA sent Commodore Matthew Perry in 1853 to force Japan to open up. Perry's arrival elevated the political power of the emperor, and in 1868 a movement forcibly removed the shogun from power, bringing the Emperor to Edo, which was renamed Tokyo. [Class 11, Ch. 7, p. 157]\n\nFollowing the restoration, the Meiji government modernized the economy by raising funds through agricultural taxes, building Japan's first railway between Tokyo and Yokohama from 1870 to 1872, importing European textile machinery, employing foreign technicians, sending students abroad, and launching modern banking institutions in 1872. [Class 11, Ch. 7, p. 160]\n\nThe economy was further developed by supporting major shipbuilders like Mitsubishi and Sumitomo through subsidies and tax benefits, leading to the dominance of large family-controlled business organizations known as zaibatsu. [Class 11, Ch. 7, p. 160]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1406.0
+      }
+    ],
+    "ncert-08": [
+      {
+        "question_id": "ncert-08",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 1, p. 2]",
+          "[Class 12, Ch. 1, p. 2]",
+          "[Class 12, Ch. 1, p. 6]",
+          "[Class 12, Ch. 1, p. 5]",
+          "[Class 12, Ch. 1, p. 6]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Map 1 shows several important Mature Harappan sites including Manda, Harappa, Banawali, Rakhigarhi, Mitathal, Ganweriwala, Kot Diji, Chanhudaro, Amri, Balakot, Mohenjodaro, Sutkagendor, Dholavira, Lothal, Nageshwar, Rangpur, and Kalibangan, alongside the Arabian Sea. [Class 12, Ch. 1, p. 2]\n\nThe river systems identified on the map include the Jhelum, Chenab, Ravi, Indus, Yamuna, Ganga, Chambal, Sabarmati, Mahi, Narmada, and Sutlej. [Class 12, Ch. 1, p. 2]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3218.0
+      },
+      {
+        "question_id": "ncert-08",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 1, p. 2]",
+          "[Class 12, Ch. 1, p. 2]",
+          "[Class 12, Ch. 1, p. 17]",
+          "[Class 12, Ch. 1, p. 21]",
+          "[Class 12, Ch. 1, p. 17]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The map of important Mature Harappan sites displays several river systems, including the Jhelum, Chenab, Ravi, Sutlej, Indus, Yamuna, Ganga, Chambal, Sabarmati, Mahi, and Narmada, along with the Arabian Sea. [Class 12, Ch. 1, p. 2]\n\nThe specific archaeological sites identified on this map include Manda, Harappa, Banawali, Rakhigarhi, Mitathal, Ganweriwala, Kot Diji, Chanhudaro, Amri, Balakot, Mohenjodaro, Sutkagendor, Dholavira, Lothal, Nageshwar, and Rangpur. [Class 12, Ch. 1, p. 2]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 12016.0
+      }
+    ],
+    "ncert-09": [
+      {
+        "question_id": "ncert-09",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 2, p. 33]",
+          "[Class 12, Ch. 2, p. 48]",
+          "[Class 12, Ch. 2, p. 32]",
+          "[Class 12, Ch. 2, p. 33]",
+          "[Class 12, Ch. 2, p. 52]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The map of Asokan inscriptions shows a vast geographic distribution spanning from the present-day North West Frontier Provinces of Pakistan to Andhra Pradesh, Orissa, and Uttarakhand in India, containing major rock edicts, minor rock edicts, and pillar inscriptions at various sites such as Kandahar, Mansehra, Shahbazgarhi, Taxila, Kalsi, Topra, Meerut, Bahapur, Bairat, Bhabru, Girnar, Sopara, Ujjayini, Sanchi, Nigalisagar, Rummindei, Rampurwa, Lauriya Nandangarh, Lauriya Araraj, Gujarra, Kaushambi, Ahraura, Sarnath, Sahasram, Pataliputra, Shishupalgarh, Jaugada, Sannati, Maski, Gavimath, Palkigundu, Jatinga Rameshwar, Siddapur, Brahmagiri, Nittur, Rajula Mandagiri, and Udegolam. [Class 12, Ch. 2, p. 33] [Class 12, Ch. 2, p. 32]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2860.0
+      },
+      {
+        "question_id": "ncert-09",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 2, p. 33]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 12, Ch. 2, p. 48]",
+          "[Class 12, Ch. 2, p. 52]",
+          "[Class 12, Ch. 2, p. 35]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The map of Asokan inscriptions shows that the same message was engraved across a vast geographic range, extending from the present-day North West Frontier Provinces of Pakistan to Andhra Pradesh, Orissa, and Uttarakhand in India. [Class 12, Ch. 2, p. 33]\n\nMap 2 indicates specific sites for different types of inscriptions, categorizing them into major rock edicts, minor rock edicts, and pillar inscriptions distributed across various regions of the subcontinent. [Class 12, Ch. 2, p. 33]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2407.0
+      }
+    ],
+    "ncert-10": [
+      {
+        "question_id": "ncert-10",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 3, p. 55]",
+          "[Class 12, Ch. 3, p. 56]",
+          "[Class 12, Ch. 3, p. 56]",
+          "[Class 12, Ch. 3, p. 57]",
+          "[Class 12, Ch. 3, p. 80]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Patriliny means tracing family descent specifically from father to son, grandson, and further down the male line. Under this system, sons were entitled to claim their fathers' resources and property upon their death, which for kings meant laying claim to the royal throne and patrimony. Most ruling dynasties from the sixth century BCE onward claimed to follow this ideal, and its value was heavily reinforced by the central story and conflict of the Mahabharata. [Class 12, Ch. 3, p. 55]\n\nAlthough patriliny was the primary framework for royal succession, actual practices varied. While sons normally succeeded their fathers, there were situations where brothers succeeded one another, other kinsmen laid claim to the throne, or—in very exceptional circumstances—women such as Prabhavati Gupta exercised power. [Class 12, Ch. 3, p. 55] [Class 12, Ch. 3, p. 56]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1829.0
+      },
+      {
+        "question_id": "ncert-10",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 3, p. 55]",
+          "[Class 12, Ch. 3, p. 57]",
+          "[Class 12, Ch. 3, p. 56]",
+          "[Class 12, Ch. 3, p. 56]",
+          "[Class 12, Ch. 3, p. 80]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Patriliny means tracing descent from father to son, grandson, and so on. [Class 12, Ch. 3, p. 55]\n\nUnder the system of patriliny, sons could claim their fathers' resources and the throne when their fathers died. [Class 12, Ch. 3, p. 55]\n\nMost ruling dynasties from approximately the sixth century BCE onwards claimed to follow patriliny, which shaped royal succession by establishing that a father's patrimony and royal power would pass down to his sons and subsequent male descendants. [Class 12, Ch. 3, p. 55] [Class 12, Ch. 3, p. 57]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1359.0
+      }
+    ],
+    "ncert-11": [
+      {
+        "question_id": "ncert-11",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 4, p. 83]",
+          "[Class 12, Ch. 4, p. 97]",
+          "[Class 12, Ch. 4, p. 97]",
+          "[Class 12, Ch. 4, p. 83]",
+          "[Class 12, Ch. 4, p. 99]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "answer": "The plan of the Great Stupa at Sanchi provides a horizontal perspective of the building, showing its circular layout and structural features from above. [Class 12, Ch. 4, p. 97]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 7859.0
+      },
+      {
+        "question_id": "ncert-11",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 4, p. 97]",
+          "[Class 12, Ch. 4, p. 97]",
+          "[Class 12, Ch. 4, p. 83]",
+          "[Class 12, Ch. 4, p. 99]",
+          "[Class 12, Ch. 4, p. 98]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The plan of the Great Stupa at Sanchi provides a horizontal perspective of the building. [Class 12, Ch. 4, p. 97]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 4953.0
+      }
+    ],
+    "ncert-12": [
+      {
+        "question_id": "ncert-12",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 5, p. 124]",
+          "[Class 12, Ch. 5, p. 125]",
+          "[Class 12, Ch. 5, p. 124]",
+          "[Class 12, Ch. 5, p. 124]",
+          "[Class 12, Ch. 5, p. 138]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Al-Biruni identified three main barriers that obstructed his understanding of Indian society: language (specifically, that Sanskrit was vastly different from Arabic and Persian, making the translation of ideas and concepts difficult), differences in religious beliefs and practices, and the self-absorption and consequent insularity of the local population. [Class 12, Ch. 5, p. 124]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1063.0
+      },
+      {
+        "question_id": "ncert-12",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 5, p. 124]",
+          "[Class 12, Ch. 5, p. 125]",
+          "[Class 12, Ch. 5, p. 126]",
+          "[Class 12, Ch. 5, p. 124]",
+          "[Class 12, Ch. 5, p. 125]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Al-Biruni identified three main barriers that obstructed his understanding of Indian society: the difference in language, as Sanskrit was very different from Arabic and Persian making translation difficult; the difference in religious beliefs and practices; and the self-absorption and consequent insularity of the local population. [Class 12, Ch. 5, p. 124]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2297.0
+      }
+    ],
+    "ncert-13": [
+      {
+        "question_id": "ncert-13",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 6, p. 147]",
+          "[Class 12, Ch. 6, p. 147]",
+          "[Class 12, Ch. 6, p. 148]",
+          "[Class 12, Ch. 6, p. 168]",
+          "[Class 12, Ch. 3, p. 54]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Virashaiva or Lingayat tradition, which emerged in Karnataka during the twelfth century under the leadership of Basavanna, was distinguished by specific religious, social, and funerary practices. [Class 12, Ch. 6, p. 147]\n\nFollowers worshipped Shiva as a linga, and men typically wore a small linga in a silver case on a loop strung over their left shoulder. They revered wandering monks known as jangama and expressed their tradition through sayings called vachanas composed in Kannada by both women and men. [Class 12, Ch. 6, p. 147]\n\nSocially, the Lingayats challenged the caste system, rejected the notion of pollution attributed to certain groups by Brahmanas, and questioned the theory of rebirth. They also encouraged practices prohibited in the Dharmashastras, such as post-puberty marriage and the remarriage of widows. [Class 12, Ch. 6, p. 147]\n\nBecause they believed that a devotee unites with Shiva upon death without returning to this world, they did not perform cremation or other funerary rites prescribed in the Dharmashastras, choosing instead to ceremonially bury their dead. [Class 12, Ch. 6, p. 147]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 5843.0
+      },
+      {
+        "question_id": "ncert-13",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 6, p. 147]",
+          "[Class 12, Ch. 6, p. 147]",
+          "[Class 12, Ch. 6, p. 148]",
+          "[Class 12, Ch. 6, p. 168]",
+          "[Class 12, Ch. 6, p. 142]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Virashaiva or Lingayat tradition was characterized by distinct religious, social, and funerary practices that departed from Brahmanical norms, such as worshipping Shiva as a linga, wearing a small linga in a silver case on a loop over the left shoulder, and revering wandering monks known as jangama. [Class 12, Ch. 6, p. 147]\n\nInstead of following the funerary rites prescribed in the Dharmashastras like cremation, Lingayats ceremonially buried their dead because they believed that a devotee would unite with Shiva upon death and not return to this world. [Class 12, Ch. 6, p. 147]\n\nThey also challenged the caste system, the concept of pollution associated with certain groups by Brahmanas, and the theory of rebirth, while encouraging practices disapproved by the Dharmashastras such as post-puberty marriage and widow remarriage. [Class 12, Ch. 6, p. 147]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3485.0
+      }
+    ],
+    "ncert-14": [
+      {
+        "question_id": "ncert-14",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 7, p. 190]",
+          "[Class 12, Ch. 7, p. 189]",
+          "[Class 12, Ch. 7, p. 191]",
+          "[Class 12, Ch. 7, p. 190]",
+          "[Class 12, Ch. 7, p. 190]"
+        ],
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "answer": "The NCERT plan of the temple in Fig. 7.30 labels various architectural features with letters: A marks the central shrine, B and C mark shrines, D marks a shrine or structure, E, F, G, and H mark gopurams or gateways, J and K mark other structures or pavilions, and L and M mark entrances or colonnades. [Class 12, Ch. 7, p. 190]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3625.0
+      },
+      {
+        "question_id": "ncert-14",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 7, p. 176]",
+          "[Class 12, Ch. 7, p. 195]",
+          "[Class 12, Ch. 7, p. 190]",
+          "[Class 12, Ch. 7, p. 195]",
+          "[Class 12, Ch. 7, p. 191]"
+        ],
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "answer": "The provided evidence mentions that the plan of Vijayanagara includes three major zones, a central part with channels connecting to the river, and fortification walls, but it does not list or label the specific features shown on the plan map itself. [Class 12, Ch. 7, p. 176]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3437.0
+      }
+    ],
+    "ncert-15": [
+      {
+        "question_id": "ncert-15",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 9, p. 231]",
+          "[Class 12, Ch. 9, p. 257]",
+          "[Class 12, Ch. 9, p. 230]",
+          "[Class 12, Ch. 9, p. 229]",
+          "[Class 12, Ch. 9, p. 230]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "answer": "The Permanent Settlement changed the role of Bengal's rajas and taluqdars by reclassifying them as zamindars who were required to contract and pay a revenue demand fixed in perpetuity, functioning as state revenue collectors rather than traditional village landowners. [Class 12, Ch. 9, p. 229]\n\nUnder this settlement, zamindars faced strict payment obligations: the revenue demand was invariable regardless of the harvest and had to be paid punctually by sunset on a specified date under the Sunset Law, or else their zamindari would be auctioned. [Class 12, Ch. 9, p. 230]\n\nAdditionally, the Permanent Settlement initially restricted the zamindars' autonomy and power by disbanding their troops, abolishing customs duties, placing their courts under a Company-appointed Collector, and stripping them of their authority to organize local justice and police. [Class 12, Ch. 9, p. 230]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 5844.0
+      },
+      {
+        "question_id": "ncert-15",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 9, p. 229]",
+          "[Class 12, Ch. 9, p. 228]",
+          "[Class 12, Ch. 9, p. 229]",
+          "[Class 12, Ch. 9, p. 229]",
+          "[Class 12, Ch. 9, p. 230]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Under the Permanent Settlement, rajas and taluqdars in Bengal were reclassified as zamindars who were required to pay a revenue demand fixed permanently in perpetuity, functioning as state revenue collectors rather than traditional village landowners. [Class 12, Ch. 9, p. 229]\n\nThe zamindars were tasked with collecting rent from the villages within their revenue estate, paying the fixed revenue to the East India Company regularly, and retaining any remaining difference as their personal income. [Class 12, Ch. 9, p. 229] [Class 12, Ch. 9, p. 230]\n\nAdditionally, the Permanent Settlement restricted the autonomy and authority of zamindars by disbanding their troops, abolishing customs duties, placing their courts under Company-appointed collectors, and stripping them of their powers to organize local justice and police. [Class 12, Ch. 9, p. 230]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2641.0
+      }
+    ],
+    "ncert-16": [
+      {
+        "question_id": "ncert-16",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 10, p. 264]",
+          "[Class 12, Ch. 10, p. 264]",
+          "[Class 12, Ch. 10, p. 264]",
+          "[Class 12, Ch. 10, p. 265]",
+          "[Class 12, Ch. 10, p. 264]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Rumours circulated among the sepoys that the newly introduced Enfield rifle cartridges were coated with the fat of cows and pigs, and that biting these bullets would corrupt their caste and religion. [Class 12, Ch. 10, p. 264]\n\nThis belief sparked widespread panic and fear across the sepoy lines of North India, persisting despite assurances from British officers. [Class 12, Ch. 10, p. 264]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2875.0
+      },
+      {
+        "question_id": "ncert-16",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 10, p. 264]",
+          "[Class 12, Ch. 10, p. 264]",
+          "[Class 12, Ch. 10, p. 264]",
+          "[Class 12, Ch. 10, p. 265]",
+          "[Class 12, Ch. 10, p. 269]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "In 1857, rumours circulated among the sepoys that the bullets and cartridges of the newly introduced Enfield rifles were coated with the fat of cows and pigs. It was believed that biting these cartridges would corrupt their caste and religion. [Class 12, Ch. 10, p. 264] [Class 12, Ch. 10, p. 265]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1422.0
+      }
+    ],
+    "ncert-17": [
+      {
+        "question_id": "ncert-17",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 11, p. 296]",
+          "[Class 12, Ch. 11, p. 298]",
+          "[Class 12, Ch. 11, p. 297]",
+          "[Class 12, Ch. 11, p. 297]",
+          "[Class 12, Ch. 11, p. 297]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Mahatma Gandhi chose salt for the civil disobedience movement because the state monopoly on its manufacture and sale was deeply unpopular and affected every Indian household, where salt was an indispensable necessity. People were forbidden from making salt even for domestic use and were forced to buy it at high prices, allowing Gandhi to strategically target this law to mobilize widespread discontent against British rule. Furthermore, Gandhi considered the salt tax a fourfold curse because it deprived people of a village industry, involved the wanton destruction of natural property by the government, wasted national expenditure on that destruction, and exacted an exorbitant tax of over 1,000 percent from starving people. [Class 12, Ch. 11, p. 296] [Class 12, Ch. 11, p. 297]\n\nTo challenge the salt law, Gandhi began walking from his ashram at Sabarmati toward the ocean on March 12, 1930, after giving advance notice to Viceroy Lord Irwin. He reached the sea three weeks later on April 6, 1930, at Dandi, where he made a fistful of salt—and where satyagrahis picked up natural salt—thereby breaking the law and making himself a criminal in the eyes of the state while parallel salt marches took place across the country. [Class 12, Ch. 11, p. 297]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 5469.0
+      },
+      {
+        "question_id": "ncert-17",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 11, p. 300]",
+          "[Class 12, Ch. 11, p. 298]",
+          "[Class 12, Ch. 11, p. 297]",
+          "[Class 12, Ch. 11, p. 296]",
+          "[Class 12, Ch. 11, p. 298]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Mahatma Gandhi chose salt for civil disobedience because the state's monopoly on the manufacture and sale of salt was one of the most widely disliked laws in British India. Salt was indispensable in every Indian household, but people were forbidden from making it even for domestic use and were forced to buy it at high prices from shops, making the monopoly deeply unpopular and allowing Gandhiji to mobilise wider discontent against British rule. [Class 12, Ch. 11, p. 297] [Class 12, Ch. 11, p. 300]\n\nAfter beginning his walk from the ashram at Sabarmati on 12 March 1930, Gandhiji reached the seaside hamlet of Dandi three weeks later. There, on 5 April 1930, he spoke about the power of peace and non-violence, and the next day he broke the salt tax law by picking up a fistful of salt, thereby making himself a criminal in the eyes of the law. [Class 12, Ch. 11, p. 298] [Class 12, Ch. 11, p. 297]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2875.0
+      }
+    ],
+    "ncert-18": [
+      {
+        "question_id": "ncert-18",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 12, p. 329]",
+          "[Class 12, Ch. 12, p. 328]",
+          "[Class 12, Ch. 11, p. 301]",
+          "[Class 12, Ch. 12, p. 330]",
+          "[Class 12, Ch. 12, p. 330]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Members of the Constituent Assembly raised strong objections to separate electorates, viewing them as harmful, self-destructive, and contrary to the creation of a unified nation-state. Nationalists argued that separate electorates were a British tactic designed to divide the people, and many feared they would lead to divided loyalties, continued civil war, riots, and violence reminiscent of the partition of the country. Leaders like Govind Ballabh Pant and Sardar Patel contended that such a system would permanently isolate minorities, render them vulnerable, and deprive them of an effective voice in government by encouraging people to think always in terms of communities rather than as equal citizens of a single State. Additionally, prominent figures like Mahatma Gandhi opposed separate electorates for lower castes on the grounds that it would prevent their integration into mainstream society and permanently segregate them from other caste Hindus. Ultimately, these arguments resonated broadly, leading even Muslim leaders such as Begum Aizaas Rasul and most Muslim members of the Constituent Assembly to conclude by 1949 that separate electorates were against the interests of minorities and that active participation in the democratic process was instead required. [Class 12, Ch. 12, p. 329] [Class 12, Ch. 12, p. 328] [Class 12, Ch. 11, p. 301] [Class 12, Ch. 12, p. 330]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3922.0
+      },
+      {
+        "question_id": "ncert-18",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 12, p. 333]",
+          "[Class 12, Ch. 12, p. 330]",
+          "[Class 12, Ch. 12, p. 330]",
+          "[Class 12, Ch. 12, p. 329]",
+          "[Class 12, Ch. 12, p. 328]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "answer": "Nationalists in the Constituent Assembly raised numerous objections to separate electorates, viewing them as a British tool designed to divide the populace and as a harmful poison that had incited inter-communal bloodshed and led to the country's partition. Leaders like Sardar Patel warned that separate electorates fractured the nation and threatened peace, while R.V. Dhulekar urged minorities to abandon safeguards originally exploited by the English. Additionally, figures like Govind Ballabh Pant argued that separate electorates were suicidal and detrimental to minorities themselves because they would permanently isolate minority groups, leave them vulnerable, and deny them an effective voice in government. Critics also maintained that prioritizing communities over citizens fostered unwholesome, divided loyalties that hindered the formation of a unified nation-state. Eventually, even many Muslim members, such as Begum Aizaas Rasul, concluded that separate electorates were self-destructive and contrary to minority interests, noting instead that minorities needed to actively participate in the democratic process. [Class 12, Ch. 12, p. 328] [Class 12, Ch. 12, p. 329] [Class 12, Ch. 12, p. 330]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1719.0
+      }
+    ],
+    "ncert-19": [
+      {
+        "question_id": "ncert-19",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 8, p. 211]",
+          "[Class 12, Ch. 8, p. 222]",
+          "[Class 12, Ch. 8, p. 213]",
+          "[Class 12, Ch. 8, p. 212]",
+          "[Class 12, Ch. 8, p. 212]"
+        ],
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "answer": "The provided evidence does not contain information about labour and dues within a European feudal manor. [Class 12, Ch. 8, p. 211] [Class 12, Ch. 8, p. 212] [Class 12, Ch. 8, p. 213] [Class 12, Ch. 8, p. 222]\n\nIn Mughal India, zamindars were landed proprietors who lived off agriculture without directly participating in its production processes, enjoying social and economic privileges due to their superior rural status, caste, and state services (khidmat). [Class 12, Ch. 8, p. 211]\n\nZamindars held extensive personal lands called milkiyat, which were cultivated for private use using hired or servile labour, and they could freely sell, bequeath, or mortgage these lands. [Class 12, Ch. 8, p. 211]\n\nZamindars derived power from collecting revenue on behalf of the state (for financial compensation) and from controlling military resources, including fortresses, cavalry, artillery, and infantry. [Class 12, Ch. 8, p. 211]\n\nAlthough zamindars were an exploitative class, their relationship with the peasantry involved reciprocity, paternalism, and patronage, as they spearheaded land colonisation, provided cultivators with means of cultivation like cash loans, and established markets (haats). [Class 12, Ch. 8, p. 212]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1891.0
+      },
+      {
+        "question_id": "ncert-19",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 4, p. 88]",
+          "[Class 12, Ch. 8, p. 211]",
+          "[Class 11, Ch. 4, p. 87]",
+          "[Class 12, Ch. 8, p. 196]",
+          "[Class 11, Ch. 4, p. 86]"
+        ],
+        "recall": 0.5,
+        "reciprocal_rank": 0.5,
+        "answer": "In a European feudal manor, peasants cultivated their own land as well as the lord's land, and they performed direct labour services for the lords in exchange for military protection and judicial control. In contrast, Mughal zamindars were landed proprietors who did not participate directly in agricultural production; instead, they held personal milkiyat lands cultivated for private use with hired or servile labour, and they derived power from performing state services such as collecting revenue, alongside maintaining military resources like fortresses and armed contingents. [Class 11, Ch. 4, p. 88] [Class 12, Ch. 8, p. 211]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2406.0
+      }
+    ],
+    "ncert-20": [
+      {
+        "question_id": "ncert-20",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 2, p. 33]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 11, Ch. 2, p. 42]",
+          "[Class 12, Ch. 2, p. 33]",
+          "[Class 11, Ch. 2, p. 42]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "The Roman Empire administered its vast and diverse territories through a network of urban centers, such as Carthage, Alexandria, and Antioch, which served as the bedrock for taxing provincial countrysides. [Class 11, Ch. 2, p. 42]\n\nLocal upper classes in the Roman provinces actively collaborated with the state by helping administer their own territories and raise taxes, eventually supplying most of the administrative and military command cadres. [Class 11, Ch. 2, p. 42]\n\nIn contrast, the Mauryan Empire administered its diverse territories through five major political centers—the capital Pataliputra and provincial centers like Taxila, Ujjayini, Tosali, and Suvarnagiri—where administrative control was likely strongest. [Class 12, Ch. 2, p. 33]\n\nMauryan control over vast distances was also reinforced by communicating royal messages through inscriptions placed across the empire, from the North West Frontier Provinces to Andhra Pradesh, Orissa, and Uttarakhand. [Class 12, Ch. 2, p. 33]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2953.0
+      },
+      {
+        "question_id": "ncert-20",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 2, p. 38]",
+          "[Class 12, Ch. 2, p. 32]",
+          "[Class 11, Ch. 2, p. 55]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 11, Ch. 2, p. 39]"
+        ],
+        "recall": 0.5,
+        "reciprocal_rank": 0.5,
+        "answer": "The provided evidence is insufficient to compare how the Roman provincial government and the Mauryan Empire administered territory across large distances, because the text only discusses the administrative centres, communication routes, military coordination, and ideological strategies of the Mauryan Empire, without providing corresponding details on the internal administrative mechanisms of the Roman provincial government. [Class 11, Ch. 2, p. 38] [Class 11, Ch. 2, p. 39] [Class 11, Ch. 2, p. 55] [Class 12, Ch. 2, p. 32] [Class 12, Ch. 2, p. 34]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1922.0
+      }
+    ],
+    "ncert-21": [
+      {
+        "question_id": "ncert-21",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 21]",
+          "[Class 12, Ch. 2, p. 51]",
+          "[Class 11, Ch. 1, p. 21]",
+          "[Class 11, Ch. 1, p. 16]"
+        ],
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "answer": "The provided evidence discusses the trade networks, resource limitations, and urban development of Mesopotamian cities like Ur and Mari, but it does not contain information regarding how urban trade networks functioned in Harappan cities. [Class 11, Ch. 1, p. 13] [Class 11, Ch. 1, p. 21] [Class 12, Ch. 2, p. 51] [Class 11, Ch. 1, p. 16]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1703.0
+      },
+      {
+        "question_id": "ncert-21",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 1, p. 14]",
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 12, Ch. 1, p. 12]",
+          "[Class 11, Ch. 1, p. 24]",
+          "[Class 12, Ch. 1, p. 13]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Harappan and Mesopotamian urban trade networks both involved extensive long-distance exchange, but they functioned through different geographic connections and administrative practices. Harappan cities procured raw materials by establishing specific settlements like Shortughai for lapis lazuli and Nageshwar for shell, sending expeditions to regions like the Khetri region for copper and south India for gold, and engaging in sea trade with distant lands such as Oman, Bahrain (Dilmun), and Mesopotamia (referred to in Mesopotamian texts as Meluhha), where Harappan artifacts like seals, weights, dice, beads, and black-clay-coated jars have been found. [Class 12, Ch. 1, p. 12] [Class 12, Ch. 1, p. 14] [Class 12, Ch. 1, p. 13]\n\nIn contrast, Mesopotamian urban trade networks relied heavily on river transport via canals and natural channels, with the Euphrates serving as a major world route that connected southern cities to mineral-rich uplands in Turkey, Syria, and Lebanon. Cities like Mari prospered directly on this river trade by inspecting boat cargoes—such as grinding stones, wood, wine, and oil—and levying a charge of about one-tenth the value of the goods before allowing them to continue downstream, while also managing relations and vigilance over pastoral tribes in the surrounding zone. [Class 11, Ch. 1, p. 13] [Class 11, Ch. 1, p. 24]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1719.0
+      }
+    ],
+    "ncert-22": [
+      {
+        "question_id": "ncert-22",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 28]",
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 9]",
+          "[Class 11, Ch. 1, p. 26]",
+          "[Class 11, Ch. 1, p. 16]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Writing in Mesopotamia was used to record economic transactions, such as keeping lists of goods like oxen, fish, and bread loaves brought into or distributed from temples, and to store information, send messages afar, and demonstrate the superiority of Mesopotamian urban culture. [Class 11, Ch. 1, p. 13] [Class 11, Ch. 1, p. 16]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1250.0
+      },
+      {
+        "question_id": "ncert-22",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 25]",
+          "[Class 11, Ch. 1, p. 14]",
+          "[Class 11, Ch. 1, p. 28]",
+          "[Class 11, Ch. 1, p. 13]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Writing in Mesopotamia was used to store information, send messages afar, keep records of goods brought into or distributed from temples, maintain separate transactional records, and serve as a symbol of the superiority of urban culture. [Class 11, Ch. 1, p. 16] [Class 11, Ch. 1, p. 13]\n\nOver time, writing expanded to include making dictionaries, giving legal validity to land transfers, narrating the deeds of kings, announcing changes to customary laws, and supporting scholarly traditions and science. [Class 11, Ch. 1, p. 25] [Class 11, Ch. 1, p. 14]\n\nCalendars and time reckoning were used to divide the year into 12 months based on the moon's revolution around the earth, divide the month into four weeks, split the day into 24 hours, and divide the hour into 60 minutes. [Class 11, Ch. 1, p. 25]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1421.0
+      }
+    ],
+    "ncert-23": [
+      {
+        "question_id": "ncert-23",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 2, p. 46]",
+          "[Class 12, Ch. 2, p. 45]",
+          "[Class 12, Ch. 2, p. 46]",
+          "[Class 12, Ch. 2, p. 44]",
+          "[Class 12, Ch. 2, p. 46]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Numismatics helps researchers reconstruct possible commercial networks and understand economic exchange in early historic India through the study of ancient coins. [Class 12, Ch. 2, p. 44]\n\nPunch-marked coins, made of silver and copper from about the sixth century BCE onwards, are among the earliest minted and used coins recovered from archaeological excavations across the subcontinent. [Class 12, Ch. 2, p. 44]\n\nThese coins get their name because symbols were punched or stamped onto their metal surfaces. [Class 12, Ch. 2, p. 45]\n\nAttempts to match the symbols on punch-marked coins to specific ruling dynasties like the Mauryas suggest they were issued by kings, though it is also likely that merchants, bankers, and townspeople issued some of them. [Class 12, Ch. 2, p. 44]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 6328.0
+      },
+      {
+        "question_id": "ncert-23",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 2, p. 46]",
+          "[Class 12, Ch. 2, p. 46]",
+          "[Class 12, Ch. 2, p. 45]",
+          "[Class 12, Ch. 2, p. 45]",
+          "[Class 12, Ch. 2, p. 46]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "answer": "Numismatics helps historians reconstruct possible commercial networks, trace trade and economic exchanges across and beyond political boundaries, and understand the economic participation of different states, tribal republics, and empires during early historic India. [Class 12, Ch. 2, p. 45] [Class 12, Ch. 2, p. 46]\n\nPunch-marked coins, made of silver and copper from about the sixth century BCE onwards, are among the earliest coins to be minted and used in the Indian subcontinent. They derive their name from the symbols that were punched or stamped onto their metal surfaces, and their recovery from excavations at numerous sites across the subcontinent allows numismatists to study early commercial networks and trade exchanges. [Class 12, Ch. 2, p. 45] [Class 12, Ch. 2, p. 46]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3907.0
+      }
+    ],
+    "ncert-24": [
+      {
+        "question_id": "ncert-24",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 17]",
+          "[Class 11, Ch. 1, p. 17]",
+          "[Class 11, Ch. 1, p. 19]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Temples in southern Mesopotamia became economic institutions because the local god was considered the theoretical owner of the community's agricultural fields, fisheries, and herds, receiving offerings of grain, curd, and fish from the people. Over time, the temple expanded its role by organizing production above the household level—such as oil pressing, grain grinding, spinning, and wool weaving—employing merchants, and keeping written records of distributions and allotments for items like grain, plough animals, bread, beer, and fish. Furthermore, victorious chiefs contributed precious booty, fine stones, and metals to beautify the temples and established efficient systems to account for incoming and outgoing temple wealth. [Class 11, Ch. 1, p. 16] [Class 11, Ch. 1, p. 17]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3141.0
+      },
+      {
+        "question_id": "ncert-24",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 17]",
+          "[Class 11, Ch. 1, p. 28]",
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 18]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": null,
+        "assessment": null,
+        "answer_status": "failed:AnswerFormatError",
+        "answer_latency_ms": null
+      }
+    ],
+    "ncert-25": [
+      {
+        "question_id": "ncert-25",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 3, p. 71]",
+          "[Class 11, Ch. 7, p. 166]",
+          "[Class 11, Ch. 3, p. 70]",
+          "[Class 11, Ch. 3, p. 68]",
+          "[Class 11, Ch. 7, p. 157]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Under Mongol rule, commerce and travel along the Silk Route matured and reached its peak as trade connections expanded. Unlike previous times when trade routes terminated in China, under the Mongols the routes continued further north into Mongolia and to Karakorum, which was the heart of the new empire. [Class 11, Ch. 3, p. 71]\n\nTo maintain the coherence of the regime and ensure safe conduct and communication, travellers along the Silk Route were given a pass known as a paiza in Persian or a gerege in Mongolian, and traders paid a tax called the baj while acknowledging the authority of the Mongol Khan. [Class 11, Ch. 3, p. 71]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1328.0
+      },
+      {
+        "question_id": "ncert-25",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 3, p. 71]",
+          "[Class 11, Ch. 3, p. 59]",
+          "[Class 11, Ch. 3, p. 63]",
+          "[Class 11, Ch. 3, p. 73]",
+          "[Class 11, Ch. 3, p. 74]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Under Mongol rule, commerce and travel along the Silk Route reached its peak and trade connections matured. Unlike in earlier periods when trade routes terminated in China, the Mongol-era routes continued further north into Mongolia and to the heart of the empire at Karakorum. To maintain the regime's coherence, the Mongol administration ensured ease of travel by issuing safe-conduct passes—known as paiza in Persian and gerege in Mongolian—and collecting a tax called baj from traders, which acknowledged the authority of the Mongol Khan. [Class 11, Ch. 3, p. 71]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1359.0
+      }
+    ],
+    "ncert-26": [
+      {
+        "question_id": "ncert-26",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 2, p. 47]",
+          "[Class 12, Ch. 2, p. 48]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 12, Ch. 2, p. 51]",
+          "[Class 12, Ch. 2, p. 46]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Asoka attempted to hold his empire together by propagating dhamma, ensuring the well-being of people in this world and the next through simple and universally applicable principles. [Class 12, Ch. 2, p. 34]\n\nHe appointed special officers called dhamma mahamatta to spread the message of dhamma across the empire. [Class 12, Ch. 2, p. 34]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1281.0
+      },
+      {
+        "question_id": "ncert-26",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 2, p. 32]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 12, Ch. 2, p. 29]",
+          "[Class 12, Ch. 2, p. 52]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Asoka was the first ruler to inscribe his messages to his subjects and officials on stone surfaces, including natural rocks and polished pillars. [Class 12, Ch. 2, p. 32]\n\nHe used these inscriptions to proclaim his understanding of dhamma, which included respect for elders, generosity towards Brahmanas and those who renounced worldly life, kind treatment of slaves and servants, and respect for other religions and traditions. [Class 12, Ch. 2, p. 32]\n\nBy examining the content of these inscriptions, historians found virtually the same message engraved across a vast empire, stretching from the North West Frontier Provinces of Pakistan to Andhra Pradesh, Orissa, and Uttarakhand. [Class 12, Ch. 2, p. 34]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1328.0
+      }
+    ],
+    "ncert-27": [
+      {
+        "question_id": "ncert-27",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 9, p. 241]",
+          "[Class 12, Ch. 9, p. 241]",
+          "[Class 12, Ch. 9, p. 242]",
+          "[Class 12, Ch. 9, p. 242]",
+          "[Class 12, Ch. 9, p. 240]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "British officials encouraged the Santhals to settle in the Rajmahal hills because they wanted to reclaim land, clear forests, and expand settled cultivation to increase the volume of revenue flowing into the Company's coffers. [Class 12, Ch. 9, p. 241] [Class 12, Ch. 9, p. 240]\n\nThis policy was adopted after British efforts to subdue the local Paharias and transform them into settled agriculturists failed, as the Paharias refused to cut forests or touch the plough. [Class 12, Ch. 9, p. 240]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3687.0
+      },
+      {
+        "question_id": "ncert-27",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 9, p. 240]",
+          "[Class 12, Ch. 9, p. 241]",
+          "[Class 12, Ch. 9, p. 239]",
+          "[Class 12, Ch. 9, p. 256]",
+          "[Class 12, Ch. 9, p. 243]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "British officials encouraged the Santhals to settle in the Rajmahal hills because they failed to subdue the local Paharias and transform them into settled agriculturists, as the Paharias refused to cut forests, resisted the plough, and remained turbulent. [Class 12, Ch. 9, p. 240]\n\nIn contrast to the Paharias, the Santhals appeared to be ideal settlers who were willing to clear forests and plough the land with vigour, leading the British to give them land and persuade them to settle in the foothills. [Class 12, Ch. 9, p. 241]\n\nBy bringing these lands under cultivation and expanding settled peasant agriculture, the British aimed to increase the volume of revenue flowing into the Company's coffers. [Class 12, Ch. 9, p. 241]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3328.0
+      }
+    ],
+    "ncert-28": [
+      {
+        "question_id": "ncert-28",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 7]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 6]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Great Bath at Mohenjodaro was made watertight by setting bricks on edge and using a mortar of gypsum. [Class 12, Ch. 1, p. 8]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2953.0
+      },
+      {
+        "question_id": "ncert-28",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 25]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 7]",
+          "[Class 12, Ch. 1, p. 24]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "The Great Bath at Mohenjodaro was made watertight by setting bricks on edge and using a mortar of gypsum. [Class 12, Ch. 1, p. 8]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1703.0
+      }
+    ],
+    "ncert-29": [
+      {
+        "question_id": "ncert-29",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 24]",
+          "[Class 11, Ch. 1, p. 21]",
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 23]",
+          "[Class 11, Ch. 1, p. 24]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "When merchants passed Mari with cargo on the Euphrates, their boats stopped at the town so that local officers could board them, inspect the cargo, and levy a tax of about one-tenth of the goods' value before permitting the boats to continue downstream. [Class 11, Ch. 1, p. 24]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2593.0
+      },
+      {
+        "question_id": "ncert-29",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 24]",
+          "[Class 11, Ch. 1, p. 21]",
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 11]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "When merchants passed Mari with cargo on the Euphrates, local town officers boarded the boats to inspect the cargo and levied a charge of about one-tenth the value of the goods before permitting the boats to continue downstream. [Class 11, Ch. 1, p. 24]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1078.0
+      }
+    ],
+    "ncert-30": [
+      {
+        "question_id": "ncert-30",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 8, p. 213]",
+          "[Class 12, Ch. 8, p. 214]",
+          "[Class 12, Ch. 8, p. 215]",
+          "[Class 12, Ch. 8, p. 215]",
+          "[Class 12, Ch. 8, p. 215]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "In Mughal revenue administration, jama was the amount of land revenue assessed, whereas hasil was the amount actually collected. [Class 12, Ch. 8, p. 213]\n\nLand revenue arrangements in the Mughal Empire involved two distinct stages: first the assessment of the revenue burden, and then the actual collection. [Class 12, Ch. 8, p. 213]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1297.0
+      },
+      {
+        "question_id": "ncert-30",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 8, p. 213]",
+          "[Class 12, Ch. 8, p. 215]",
+          "[Class 12, Ch. 8, p. 215]",
+          "[Class 12, Ch. 8, p. 214]",
+          "[Class 12, Ch. 8, p. 218]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "In the land revenue arrangements of the Mughal Empire, jama was the assessed amount of revenue, whereas hasil was the amount actually collected. [Class 12, Ch. 8, p. 213]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1406.0
+      }
+    ],
+    "ncert-31": [
+      {
+        "question_id": "ncert-31",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 1, p. 1]",
+          "[Class 12, Ch. 1, p. 1]",
+          "[Class 12, Ch. 1, p. 14]",
+          "[Class 12, Ch. 1, p. 20]",
+          "[Class 12, Ch. 1, p. 13]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "answer": "Seals, weights, dice, and beads found at Mesopotamian sites suggest long-distance contacts between the Harappan civilization and distant lands. [Class 12, Ch. 1, p. 14]\n\nThe presence of similar Harappan seals in excavations at Mesopotamian sites helped establish that the Harappan civilization was contemporaneous with Mesopotamia. [Class 12, Ch. 1, p. 20]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3328.0
+      },
+      {
+        "question_id": "ncert-31",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 1, p. 14]",
+          "[Class 12, Ch. 1, p. 14]",
+          "[Class 12, Ch. 1, p. 17]",
+          "[Class 12, Ch. 1, p. 1]",
+          "[Class 12, Ch. 1, p. 14]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Seals, beads, and weights serve as archaeological evidence that suggests long-distance connections between the Harappan civilisation and distant regions such as Mesopotamia and Bahrain. [Class 12, Ch. 1, p. 14]\n\nSpecifically, items like Harappan seals, weights, dice, and beads have been discovered in Mesopotamian sites. [Class 12, Ch. 1, p. 14]\n\nAdditionally, round \"Persian Gulf\" seals originating from Bahrain occasionally feature Harappan motifs, and local weights in Bahrain followed the Harappan standard. [Class 12, Ch. 1, p. 14]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 4375.0
+      }
+    ],
+    "ncert-32": [
+      {
+        "question_id": "ncert-32",
+        "answerable": true,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 11]",
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 10]",
+          "[Class 11, Ch. 1, p. 24]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "answer": "Farming in fertile southern Mesopotamia was made unreliable by natural hazards related to the Euphrates River, which could overflow its natural outlet channels with too much water and flood the crops, or sometimes change its course altogether, requiring villages to be periodically relocated. Additionally, there were man-made problems that contributed to these agricultural uncertainties. [Class 11, Ch. 1, p. 16]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1203.0
+      },
+      {
+        "question_id": "ncert-32",
+        "answerable": true,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 11]",
+          "[Class 11, Ch. 1, p. 16]",
+          "[Class 11, Ch. 1, p. 13]",
+          "[Class 11, Ch. 1, p. 18]",
+          "[Class 11, Ch. 1, p. 16]"
+        ],
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "answer": "Farming in southern Mesopotamia was made unreliable by natural hazards, including unpredictable flooding from too much water in the Euphrates and the tendency of its natural outlet channels to change course altogether. [Class 11, Ch. 1, p. 16]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1204.0
+      }
+    ],
+    "ncert-33": [
+      {
+        "question_id": "ncert-33",
+        "answerable": false,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 11, Ch. 1, p. 23]",
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 12, Ch. 5, p. 120]",
+          "[Class 12, Ch. 5, p. 134]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence does not mention any brand of mobile phone carried by King Zimrilim during his travels. [Class 11, Ch. 1, p. 22] [Class 11, Ch. 1, p. 23] [Class 12, Ch. 5, p. 120] [Class 12, Ch. 5, p. 134]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 4094.0
+      },
+      {
+        "question_id": "ncert-33",
+        "answerable": false,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 23]",
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 11, Ch. 1, p. 15]",
+          "[Class 11, Ch. 1, p. 28]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence does not contain any information about mobile phones or the brand of mobile phone carried by King Zimrilim during his travels. [Class 11, Ch. 1, p. 23]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3172.0
+      }
+    ],
+    "ncert-34": [
+      {
+        "question_id": "ncert-34",
+        "answerable": false,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 2, p. 32]",
+          "[Class 12, Ch. 6, p. 150]",
+          "[Class 11, Ch. 3, p. 67]",
+          "[Class 12, Ch. 8, p. 221]",
+          "[Class 12, Ch. 8, p. 216]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence does not contain information about a crewed mission to Mars by the Mughal Empire. [Class 11, Ch. 3, p. 67] [Class 12, Ch. 6, p. 150] [Class 12, Ch. 8, p. 216] [Class 12, Ch. 8, p. 221]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3375.0
+      },
+      {
+        "question_id": "ncert-34",
+        "answerable": false,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 8, p. 217]",
+          "[Class 12, Ch. 8, p. 220]",
+          "[Class 12, Ch. 8, p. 221]",
+          "[Class 12, Ch. 8, p. 216]",
+          "[Class 12, Ch. 8, p. 215]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence contains no information about a crewed mission to Mars by the Mughal Empire. [Class 12, Ch. 8, p. 215] [Class 12, Ch. 8, p. 216] [Class 12, Ch. 8, p. 217] [Class 12, Ch. 8, p. 220] [Class 12, Ch. 8, p. 221]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2188.0
+      }
+    ],
+    "ncert-35": [
+      {
+        "question_id": "ncert-35",
+        "answerable": false,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 1, p. 7]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 5]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence does not contain any information about a Wi-Fi password at the Great Bath of Mohenjodaro. [Class 12, Ch. 1, p. 7] [Class 12, Ch. 1, p. 8]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 5891.0
+      },
+      {
+        "question_id": "ncert-35",
+        "answerable": false,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 8]",
+          "[Class 12, Ch. 1, p. 25]",
+          "[Class 12, Ch. 1, p. 6]",
+          "[Class 12, Ch. 1, p. 6]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence contains no information about a Wi-Fi password at the Great Bath of Mohenjodaro, as the site dates back to the ancient Harappan civilization where wireless internet technology did not exist. [Class 12, Ch. 1, p. 8] [Class 12, Ch. 1, p. 25] [Class 12, Ch. 1, p. 6]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1079.0
+      }
+    ],
+    "ncert-36": [
+      {
+        "question_id": "ncert-36",
+        "answerable": false,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 2, p. 32]",
+          "[Class 12, Ch. 4, p. 89]",
+          "[Class 12, Ch. 10, p. 272]",
+          "[Class 12, Ch. 2, p. 29]",
+          "[Class 12, Ch. 2, p. 50]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The retrieved NCERT passages and figures do not provide enough evidence to answer this question.",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1047.0
+      },
+      {
+        "question_id": "ncert-36",
+        "answerable": false,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 2, p. 32]",
+          "[Class 12, Ch. 2, p. 52]",
+          "[Class 12, Ch. 2, p. 35]",
+          "[Class 12, Ch. 2, p. 34]",
+          "[Class 12, Ch. 2, p. 34]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "Ashoka did not use a social media account to publish his edicts. Instead, he inscribed his messages to his subjects and officials on stone surfaces, including natural rocks and polished pillars. [Class 12, Ch. 2, p. 32]",
+        "assessment": {
+          "faithfulness": 1.0,
+          "answer_relevancy": 1.0,
+          "abstained": false
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1219.0
+      }
+    ],
+    "ncert-37": [
+      {
+        "question_id": "ncert-37",
+        "answerable": false,
+        "mode": "dense",
+        "citations": [
+          "[Class 12, Ch. 1, p. 16]",
+          "[Class 12, Ch. 1, p. 15]",
+          "[Class 12, Ch. 1, p. 1]",
+          "[Class 12, Ch. 1, p. 1]",
+          "[Class 12, Ch. 2, p. 29]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "Furthermore, archaeological records do not provide immediate answers or direct evidence regarding a centre of power or specific Harappan rulers. [Class 12, Ch. 1, p. 16]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 1922.0
+      },
+      {
+        "question_id": "ncert-37",
+        "answerable": false,
+        "mode": "reranked",
+        "citations": [
+          "[Class 12, Ch. 1, p. 24]",
+          "[Class 12, Ch. 1, p. 16]",
+          "[Class 12, Ch. 1, p. 1]",
+          "[Class 12, Ch. 1, p. 18]",
+          "[Class 12, Ch. 1, p. 24]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "There is no information about the identity of the first Harappan ruler from a fully deciphered royal inscription because the Harappan script remains undeciphered. [Class 12, Ch. 1, p. 1]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 984.0
+      }
+    ],
+    "ncert-38": [
+      {
+        "question_id": "ncert-38",
+        "answerable": false,
+        "mode": "dense",
+        "citations": [
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 11, Ch. 1, p. 23]",
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 12, Ch. 5, p. 124]",
+          "[Class 12, Ch. 2, p. 34]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence does not contain information about a letter from Bahdi-Lim to Zimrilim advising the king not to ride horses or proposing an alternative. [Class 11, Ch. 1, p. 22] [Class 11, Ch. 1, p. 23] [Class 12, Ch. 2, p. 34] [Class 12, Ch. 5, p. 124]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 2594.0
+      },
+      {
+        "question_id": "ncert-38",
+        "answerable": false,
+        "mode": "reranked",
+        "citations": [
+          "[Class 11, Ch. 1, p. 23]",
+          "[Class 11, Ch. 1, p. 28]",
+          "[Class 11, Ch. 1, p. 22]",
+          "[Class 11, Ch. 1, p. 15]",
+          "[Class 11, Ch. 1, p. 14]"
+        ],
+        "recall": null,
+        "reciprocal_rank": null,
+        "answer": "The provided evidence does not contain the letter from Bahdi-Lim to Zimrilim or any information regarding why the king was advised not to ride horses and what alternative was proposed. [Class 11, Ch. 1, p. 23] [Class 11, Ch. 1, p. 28] [Class 11, Ch. 1, p. 22] [Class 11, Ch. 1, p. 15] [Class 11, Ch. 1, p. 14]",
+        "assessment": {
+          "faithfulness": 0.0,
+          "answer_relevancy": 0.0,
+          "abstained": true
+        },
+        "answer_status": "scored",
+        "answer_latency_ms": 3500.0
+      }
+    ]
+  }
+}

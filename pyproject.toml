@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ncert-history-multimodal-rag"
+version = "0.1.0"
+description = "Multimodal hybrid retrieval over Class 11 and 12 NCERT History"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.10,<3",
+  "pydantic-settings>=2.7,<3",
+  "PyMuPDF>=1.25,<2",
+  "numpy>=1.26,<3",
+  "qdrant-client>=1.13,<2",
+  "rank-bm25==0.2.2",
+  "sentence-transformers>=5,<6",
+  "streamlit>=1.42,<2",
+  "httpx>=0.27,<1",
+  "filelock>=3.16,<4",
+]
+
+[project.optional-dependencies]
+web = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+layout = ["docling>=2.50,<3"]
+providers = ["openai>=1.60,<3", "google-genai>=1.20,<2"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+ncert-build = "src.indexing.build_index:main"
+ncert-eval = "src.evaluation.run_eval:main"
+
+[tool.setuptools.packages.find]
+include = ["src", "src.*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"src.evaluation" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
